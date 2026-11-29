@@ -1,0 +1,242 @@
+{
+  "amelia|ms|greeting": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_greeting.mp4",
+    "reply_sha256": "161eaa89358a6c19591ba66c68afb0c3c41d53ec18932a9942f628d8253dde5c",
+    "chunks": 2
+  },
+  "zara|en|greeting": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_greeting.mp4",
+    "reply_sha256": "d82916cff882d272d99112ff294c4285a1a26fc031a2d047c652b269d6b25f53",
+    "chunks": 1
+  },
+  "mei|zh|greeting": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_greeting.mp4",
+    "reply_sha256": "44577c526f0d465c7a92bbf875f01ea8045bb49f1abb3c10a9cdced32b28472c",
+    "chunks": 1
+  },
+  "priya|ta|greeting": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_greeting.mp4",
+    "reply_sha256": "b48267a04a2fc8b5191b6911692cdf4a0c38079a79b7c29fdaf903e94603ea9d",
+    "chunks": 2
+  },
+  "amelia|ms|time_greeting": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_time_greeting.mp4",
+    "reply_sha256": "537de3cb578468b7b245d3b14fc9be46f3679f580e4ffb3e9243c5f63316769d",
+    "chunks": 2
+  },
+  "zara|en|time_greeting": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_time_greeting.mp4",
+    "reply_sha256": "974cb0a8d603e5e2c7b9fb67f665078abc43701a1e658ab8ffe12ea7d36bd274",
+    "chunks": 1
+  },
+  "mei|zh|time_greeting": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_time_greeting.mp4",
+    "reply_sha256": "f3b511bb7e2b65802a42195dd284bdc21a9e4e76406d7a287d15324dda636dd3",
+    "chunks": 1
+  },
+  "priya|ta|time_greeting": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_time_greeting.mp4",
+    "reply_sha256": "1bd26f48c89443c83e2acfd207d1bb7160896f80d4191334bfe0b177ba5f7eff",
+    "chunks": 2
+  },
+  "amelia|ms|introduction": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_introduction.mp4",
+    "reply_sha256": "abf62bbdc6cce78635b32df96f44e4da300beac86fd7858833e533704cb4b0bd",
+    "chunks": 3
+  },
+  "zara|en|introduction": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_introduction.mp4",
+    "reply_sha256": "fe8cde3517912874ade397ef8ae636bc5a508b38135af2cbdbed03bd1f712781",
+    "chunks": 2
+  },
+  "mei|zh|introduction": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_introduction.mp4",
+    "reply_sha256": "f4f5e86dcc4e06a1b75835eb46044ff2a1dadf37ba815f9bb5355054fa460bcf",
+    "chunks": 2
+  },
+  "priya|ta|introduction": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_introduction.mp4",
+    "reply_sha256": "2dcd110cc427a5d6dda65b9be6b66813799c56c4e45efab22ac6ec06dd917359",
+    "chunks": 2
+  },
+  "amelia|ms|capabilities": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_capabilities.mp4",
+    "reply_sha256": "020f7d909d41e0141fd7643af2c53cff8da8873d19e74e2086f645be858c6ae1",
+    "chunks": 2
+  },
+  "zara|en|capabilities": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_capabilities.mp4",
+    "reply_sha256": "2711b14b7cdeb02ec604ada4cb724ca2508809cdab0da4d26c109d5e2d5da2fe",
+    "chunks": 2
+  },
+  "mei|zh|capabilities": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_capabilities.mp4",
+    "reply_sha256": "0dd8aa00d47ece41981b767cc4dad906988b617aa4d28274ef0e0d5ef8f6fb29",
+    "chunks": 3
+  },
+  "priya|ta|capabilities": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_capabilities.mp4",
+    "reply_sha256": "e2074b9a06b1ae1b00afce0784eca8d5c0fe2c2af2a6ed445f682c487a88c48a",
+    "chunks": 3
+  },
+  "amelia|ms|getting_started": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_getting_started.mp4",
+    "reply_sha256": "55916d23012edc69448a1d25fed425618a36194f6aea101d332512f79ab6651e",
+    "chunks": 5
+  },
+  "zara|en|getting_started": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_getting_started.mp4",
+    "reply_sha256": "79d294103ffa3b03ebe693b566a1ccd5f8e86eb25cfcb0808b13b3b992150550",
+    "chunks": 2
+  },
+  "mei|zh|getting_started": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_getting_started.mp4",
+    "reply_sha256": "6135ab36bbde4f29bd68f94522e2bc4eab51925de8c9ae773ed0e9aee4808839",
+    "chunks": 2
+  },
+  "priya|ta|getting_started": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_getting_started.mp4",
+    "reply_sha256": "6a8dfec62be795762fe539c1875680bf7589d060cc0c292cac09a041f22d8d90",
+    "chunks": 5
+  },
+  "amelia|ms|thanks": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_thanks.mp4",
+    "reply_sha256": "1e671ab1d2e4f03435eee4a29f91ea39080847936767ec6fa902f417ae51ff88",
+    "chunks": 2
+  },
+  "zara|en|thanks": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_thanks.mp4",
+    "reply_sha256": "c04bd2023aaa0b3f4cbeb6d8505024aaa45b54de6e62d38691275f52b28c1ab4",
+    "chunks": 1
+  },
+  "mei|zh|thanks": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_thanks.mp4",
+    "reply_sha256": "02b7485380a2ff4c5cb30d500fe32800f28e652b4428e2a30e35bd37ef40e5e7",
+    "chunks": 1
+  },
+  "priya|ta|thanks": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_thanks.mp4",
+    "reply_sha256": "81b87e74f56198ad8eede8dce089539cea0267e3e12830adcd5166291740d434",
+    "chunks": 1
+  },
+  "amelia|ms|goodbye": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_goodbye.mp4",
+    "reply_sha256": "1d64e8840d81b881711af1b35e603fd7efbe6c3306783c6614de3315dc82eb91",
+    "chunks": 2
+  },
+  "zara|en|goodbye": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_goodbye.mp4",
+    "reply_sha256": "99abc2f848e8895d0ac5eb8a5e86e7be0724913ca69aad404734067e283d62a0",
+    "chunks": 1
+  },
+  "mei|zh|goodbye": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_goodbye.mp4",
+    "reply_sha256": "b31cb5569952e9f5294b7cc008afa1187dc7f26cde97424dbb16e697d1463af6",
+    "chunks": 1
+  },
+  "priya|ta|goodbye": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_goodbye.mp4",
+    "reply_sha256": "7a7c13dd0d4e8f4d9e1ea6bedc07c0168271c8a6e07d92501ddad57c41f47dd1",
+    "chunks": 2
+  },
+  "amelia|ms|repeat": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_repeat.mp4",
+    "reply_sha256": "5b77486b327ab3abb40e9515a07a11fa332ed0ef389f5f9fc7bc7ce47b162af9",
+    "chunks": 1
+  },
+  "zara|en|repeat": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_repeat.mp4",
+    "reply_sha256": "0cfc8467d1dcaf1192300a75012199d50661635b8cd926e1ff54b5bdc666c97a",
+    "chunks": 1
+  },
+  "mei|zh|repeat": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_repeat.mp4",
+    "reply_sha256": "1d214f093a630f3d912e2d5f4a4f54f4ceac20a18cb6d7f4e7f8c78138c5d400",
+    "chunks": 1
+  },
+  "priya|ta|repeat": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_repeat.mp4",
+    "reply_sha256": "8e4ac9620939c0b878e01b6cc554ac91ca176fbb0f86fa92e0f5cf31eb7032a4",
+    "chunks": 1
+  },
+  "amelia|ms|clarify": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_clarify.mp4",
+    "reply_sha256": "51ebbd7c192dc2710f73057d74f7043f7731c3167e7d125284df39cd8b27c0e0",
+    "chunks": 2
+  },
+  "zara|en|clarify": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_clarify.mp4",
+    "reply_sha256": "295ab3af7b83ca74df205fda9fd98b49158eeab15e6ffc1a9c7623e3a7036830",
+    "chunks": 2
+  },
+  "mei|zh|clarify": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_clarify.mp4",
+    "reply_sha256": "60df9d5158675a59e5447453b3e6e912934c663d2d3ca935ea9aa6dfb31ab2e1",
+    "chunks": 2
+  },
+  "priya|ta|clarify": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_clarify.mp4",
+    "reply_sha256": "7cf0fab250e5741367886c7b36c526d231835b8bfc9444920ee5f3a13ab71e87",
+    "chunks": 2
+  },
+  "amelia|ms|change_language": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_change_language.mp4",
+    "reply_sha256": "52b888b9940a21faf30dacbc9d649ca78574a6e74dae49dafe242ac1107be51b",
+    "chunks": 3
+  },
+  "zara|en|change_language": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_change_language.mp4",
+    "reply_sha256": "ae2fcaaddf4276b3307ff9d3453cbae00bb1d415fd1305e043de2797d26da9ee",
+    "chunks": 2
+  },
+  "mei|zh|change_language": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_change_language.mp4",
+    "reply_sha256": "f3deccce0e6dccbfcee98229e246796e10447fcbb2e0327c2255fca7d8cfbcf3",
+    "chunks": 2
+  },
+  "priya|ta|change_language": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_change_language.mp4",
+    "reply_sha256": "f3f301ba234a134f4622a9306252458e70c23e044284c1ce5ebaf8e864031678",
+    "chunks": 2
+  },
+  "amelia|ms|human_help": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_human_help.mp4",
+    "reply_sha256": "79b914686bc57f3c286d1ade8a75dacc988549f2f695a0f533804e8005e291ed",
+    "chunks": 3
+  },
+  "zara|en|human_help": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_human_help.mp4",
+    "reply_sha256": "91c60124b976d9e44c141767f51dab5b5f1364d23e1e7ae841ef933f970f1fa4",
+    "chunks": 2
+  },
+  "mei|zh|human_help": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_human_help.mp4",
+    "reply_sha256": "2c3b46e0bd44b1b6480ee09701935059b92c065df60e1065e06eb40135ef654b",
+    "chunks": 2
+  },
+  "priya|ta|human_help": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_human_help.mp4",
+    "reply_sha256": "33a016abb3d56d988cbdf8abb278b805afb7d513b83f65e3ebc75d1945b034cf",
+    "chunks": 3
+  },
+  "amelia|ms|scope": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/amelia/ms/qna_friendly_scope.mp4",
+    "reply_sha256": "446d4365d2242f37d4a37b046d3de90cce1c9f14fab889734a31e43c333e96b4",
+    "chunks": 3
+  },
+  "zara|en|scope": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/zara/en/qna_friendly_scope.mp4",
+    "reply_sha256": "a4aab2dd2f36c33d39d2626ad02a82c88dff8af3b448f197362cd5cb78061139",
+    "chunks": 2
+  },
+  "mei|zh|scope": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/mei/zh/qna_friendly_scope.mp4",
+    "reply_sha256": "6150f0995c5a9eb390756773033f7e7423571dc310eb9e8152e37d7557f7a709",
+    "chunks": 2
+  },
+  "priya|ta|scope": {
+    "path": "/content/drive/MyDrive/FYP1_Avatar_Forcing_CLEAN/05_Generated_Videos/AvatarForcing_400/Finished_Videos/priya/ta/qna_friendly_scope.mp4",
+    "reply_sha256": "7c36a00552075098132d9e03a485a804f86269d0179bbbf2fa1b5a2ddc49738b",
+    "chunks": 2
+  }
+}

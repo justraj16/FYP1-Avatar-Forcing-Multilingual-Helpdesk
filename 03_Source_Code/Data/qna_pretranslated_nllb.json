@@ -1,0 +1,2276 @@
+{
+  "ms": {
+    "RU001": {
+      "question": "Apakah Raffles University?",
+      "answer": "Raffles University adalah sebuah universiti persendirian di Johor, Malaysia.",
+      "source_question": "What is Raffles University?",
+      "source_answer": "Raffles University is a private university in Johor, Malaysia."
+    },
+    "RU002": {
+      "question": "Di mana Universiti Raffles terletak?",
+      "answer": "Universiti Raffles terletak di Johor, Malaysia. Sila lihat laman web rasmi untuk alamat kampus semasa.",
+      "source_question": "Where is Raffles University located?",
+      "source_answer": "Raffles University is located in Johor, Malaysia. Please check the official website for the current campus address."
+    },
+    "RU003": {
+      "question": "Adakah Raffles University adalah universiti swasta?",
+      "answer": "Ya, Raffles University adalah sebuah universiti swasta.",
+      "source_question": "Is Raffles University a private university?",
+      "source_answer": "Yes, Raffles University is a private university."
+    },
+    "RU004": {
+      "question": "Apakah laman web rasmi?",
+      "answer": "Anda boleh melawat https://raffles-university.edu.my/ untuk maklumat universiti.",
+      "source_question": "What is the official website?",
+      "source_answer": "You can visit https://raffles-university.edu.my/ for university information."
+    },
+    "RU005": {
+      "question": "Bagaimana saya boleh menghubungi Universiti Raffles?",
+      "answer": "Anda boleh mencari maklumat kenalan terkini di laman web rasmi universiti.",
+      "source_question": "How can I contact Raffles University?",
+      "source_answer": "You can find the latest contact details on the university's official website."
+    },
+    "RU006": {
+      "question": "Berapa jam kerja universiti?",
+      "answer": "Jam kerja mungkin berbeza mengikut jabatan. Sila hubungi universiti untuk mengesahkan.",
+      "source_question": "What are the university operating hours?",
+      "source_answer": "Operating hours may differ by department. Please contact the university to confirm."
+    },
+    "RU007": {
+      "question": "Boleh saya melawat kampus?",
+      "answer": "Anda boleh menghubungi universiti untuk bertanya mengenai lawatan kampus.",
+      "source_question": "Can I visit the campus?",
+      "source_answer": "You can contact the university to enquire about campus visits."
+    },
+    "RU008": {
+      "question": "Adakah Raffles University menawarkan program pendidikan tinggi?",
+      "answer": "Ya, universiti ini menawarkan program pengajian tinggi. Sila lihat senarai program rasmi.",
+      "source_question": "Does Raffles University offer higher education programmes?",
+      "source_answer": "Yes, the university offers higher education programmes. Please check the official programme listings."
+    },
+    "RU009": {
+      "question": "Bagaimana saya boleh mendapatkan maklumat mengenai universiti?",
+      "answer": "Anda boleh menjelajahi laman web rasmi atau menghubungi pasukan kemasukan.",
+      "source_question": "How can I get information about the university?",
+      "source_answer": "You can explore the official website or contact the admissions team."
+    },
+    "RU010": {
+      "question": "Bolehkah ibu bapa menghubungi universiti?",
+      "answer": "Ya, ibu bapa boleh menghubungi universiti untuk maklumat umum, tertakluk kepada peraturan privasi pelajar.",
+      "source_question": "Can parents contact the university?",
+      "source_answer": "Yes. Parents can contact the university for general information, subject to student privacy rules."
+    },
+    "RU011": {
+      "question": "Bagaimana saya memohon ke Universiti Raffles?",
+      "answer": "Kunjungi halaman kemasukan rasmi universiti untuk memeriksa proses permohonan dan dokumen yang diperlukan.",
+      "source_question": "How do I apply to Raffles University?",
+      "source_answer": "Visit the university's official admissions page to check the application process and required documents."
+    },
+    "RU012": {
+      "question": "Bolehkah saya memohon secara dalam talian?",
+      "answer": "Sila lihat halaman kemasukan rasmi untuk kaedah permohonan yang tersedia.",
+      "source_question": "Can I apply online?",
+      "source_answer": "Please check the official admissions page for available application methods."
+    },
+    "RU013": {
+      "question": "Apakah syarat kemasukan?",
+      "answer": "Keperluan kemasukan bergantung kepada program dan kelayakan yang anda pilih.",
+      "source_question": "What are the entry requirements?",
+      "source_answer": "Entry requirements depend on your chosen programme and qualifications."
+    },
+    "RU014": {
+      "question": "Bilakah pengambilan seterusnya?",
+      "answer": "Sila hubungi kemasukan untuk tarikh kemasukan terkini.",
+      "source_question": "When is the next intake?",
+      "source_answer": "Please contact admissions for the latest intake dates."
+    },
+    "RU015": {
+      "question": "Dokumen apa yang diperlukan untuk kemasukan?",
+      "answer": "Dokumen biasa termasuk pengenalan dan transkrip akademik.",
+      "source_question": "What documents are needed for admission?",
+      "source_answer": "Common documents include identification and academic transcripts. Confirm the full list with admissions."
+    },
+    "RU016": {
+      "question": "Adakah pelajar antarabangsa boleh memohon?",
+      "answer": "Pemohon antarabangsa boleh bertanya mengenai program yang tersedia dan keperluan kemasukan.",
+      "source_question": "Can international students apply?",
+      "source_answer": "International applicants can enquire about available programmes and admission requirements."
+    },
+    "RU017": {
+      "question": "Berapa lama tempoh permohonan?",
+      "answer": "Masa pemprosesan bergantung kepada permohonan dan pengesahan dokumen.",
+      "source_question": "How long does an application take?",
+      "source_answer": "Processing times depend on the application and document verification."
+    },
+    "RU018": {
+      "question": "Bagaimana saya boleh memeriksa status permohonan saya?",
+      "answer": "Hubungi pasukan kemasukan melalui saluran komunikasi rasmi.",
+      "source_question": "How can I check my application status?",
+      "source_answer": "Contact the admissions team through the official communication channels."
+    },
+    "RU019": {
+      "question": "Bolehkah saya menukar program pilihan saya?",
+      "answer": "Sila tanya penerimaan sama ada perubahan program mungkin pada peringkat permohonan semasa anda.",
+      "source_question": "Can I change my chosen programme?",
+      "source_answer": "Please ask admissions whether a programme change is possible at your current application stage."
+    },
+    "RU020": {
+      "question": "Siapa yang harus saya hubungi mengenai kemasukan?",
+      "answer": "Pasukan kemasukan boleh membantu anda dengan permohonan, kelayakan program, dan maklumat kemasukan.",
+      "source_question": "Who should I contact about admission?",
+      "source_answer": "The admissions team can assist you with applications, programme eligibility, and intake information."
+    },
+    "RU021": {
+      "question": "Kursus apa yang tersedia?",
+      "answer": "Anda boleh meneroka program terkini di laman web rasmi Raffles University.",
+      "source_question": "What courses are available?",
+      "source_answer": "You can explore the latest programmes on the official Raffles University website."
+    },
+    "RU022": {
+      "question": "Adakah universiti menawarkan ijazah sarjana muda?",
+      "answer": "Sila periksa senarai program sarjana muda semasa.",
+      "source_question": "Does the university offer undergraduate degrees?",
+      "source_answer": "Please check the current undergraduate programme listings."
+    },
+    "RU023": {
+      "question": "Adakah universiti menawarkan ijazah pascasiswazah?",
+      "answer": "Sila lihat senarai program pascasiswazah semasa.",
+      "source_question": "Does the university offer postgraduate degrees?",
+      "source_answer": "Please review the current postgraduate programme listings."
+    },
+    "RU024": {
+      "question": "Adakah program diploma tersedia?",
+      "answer": "Sila lihat katalog program universiti semasa.",
+      "source_question": "Are diploma programmes available?",
+      "source_answer": "Please refer to the university's current programme catalogue."
+    },
+    "RU025": {
+      "question": "Adakah universiti menawarkan program perniagaan?",
+      "answer": "Periksa katalog program rasmi untuk kursus yang berkaitan dengan perniagaan yang kini tersedia.",
+      "source_question": "Does the university offer business programmes?",
+      "source_answer": "Check the official programme catalogue for currently available business-related courses."
+    },
+    "RU026": {
+      "question": "Adakah universiti menawarkan program reka bentuk?",
+      "answer": "Sila lihat senarai program yang berkaitan dengan reka bentuk semasa.",
+      "source_question": "Does the university offer design programmes?",
+      "source_answer": "Please review the current design-related programme listings."
+    },
+    "RU027": {
+      "question": "Adakah program sains komputer tersedia?",
+      "answer": "Sila periksa senarai program berkaitan pengkomputeran semasa dan keperluan kemasukan.",
+      "source_question": "Are computer science programmes available?",
+      "source_answer": "Please check the current computing-related programme listings and entry requirements."
+    },
+    "RU028": {
+      "question": "Berapa lama program ijazah mengambil masa?",
+      "answer": "Tempoh program bergantung kepada kelayakan, mod pengajian, dan kurikulum.",
+      "source_question": "How long does a degree programme take?",
+      "source_answer": "Programme duration depends on the qualification, study mode, and curriculum."
+    },
+    "RU029": {
+      "question": "Bolehkah saya belajar sambilan?",
+      "answer": "Sila tanya penerimaan mana program yang menyokong kajian separuh masa.",
+      "source_question": "Can I study part-time?",
+      "source_answer": "Please ask admissions which programmes support part-time study."
+    },
+    "RU030": {
+      "question": "Bagaimana saya memilih program yang sesuai?",
+      "answer": "Pertimbangkan minat anda, kelayakan, matlamat kerjaya, dan kurikulum program.",
+      "source_question": "How do I choose a suitable programme?",
+      "source_answer": "Consider your interests, qualifications, career goals, and the programme curriculum."
+    },
+    "RU031": {
+      "question": "Berapa kos kuliah?",
+      "answer": "Yuran pengajian berbeza-beza mengikut program dan kemasukan. Sila minta jadual yuran terkini.",
+      "source_question": "How much are the tuition fees?",
+      "source_answer": "Tuition fees vary by programme and intake. Please request the latest fee schedule."
+    },
+    "RU032": {
+      "question": "Di mana saya boleh memeriksa yuran kuliah saya?",
+      "answer": "Sila rujuk laporan bayaran rasmi anda atau hubungi jabatan kewangan.",
+      "source_question": "Where can I check my tuition fees?",
+      "source_answer": "Please refer to your official fee statement or contact the finance department."
+    },
+    "RU033": {
+      "question": "Bagaimana saya boleh membayar yuran sekolah saya?",
+      "answer": "Sila ikuti kaedah pembayaran yang diluluskan yang disenaraikan dalam arahan yuran rasmi anda.",
+      "source_question": "How can I pay my tuition fees?",
+      "source_answer": "Please follow the approved payment methods listed in your official fee instructions."
+    },
+    "RU034": {
+      "question": "Bolehkah saya membayar yuran sekolah secara cicilan?",
+      "answer": "Sila hubungi jabatan kewangan mengenai pengaturan pembayaran yang tersedia.",
+      "source_question": "Can I pay tuition fees in instalments?",
+      "source_answer": "Please contact the finance department about available payment arrangements."
+    },
+    "RU035": {
+      "question": "Adakah universiti menawarkan biasiswa?",
+      "answer": "Anda boleh menanyakan mengenai biasiswa yang terdapat pada masa ini dan syarat kelayakan mereka.",
+      "source_question": "Does the university offer scholarships?",
+      "source_answer": "You can enquire about currently available scholarships and their eligibility requirements."
+    },
+    "RU036": {
+      "question": "Bagaimana saya memohon biasiswa?",
+      "answer": "Periksa keperluan permohonan biasiswa dan tarikh akhir dengan universiti.",
+      "source_question": "How do I apply for a scholarship?",
+      "source_answer": "Check the scholarship application requirements and deadlines with the university."
+    },
+    "RU037": {
+      "question": "Adakah terdapat biasiswa untuk pelajar antarabangsa?",
+      "answer": "Sila tanya kemasukan mengenai kelayakan biasiswa bagi pemohon antarabangsa.",
+      "source_question": "Are there scholarships for international students?",
+      "source_answer": "Please ask admissions about scholarship eligibility for international applicants."
+    },
+    "RU038": {
+      "question": "Apa yang akan berlaku jika saya membayar bayaran saya lewat?",
+      "answer": "Prosedur pembayaran lewat bergantung kepada dasar universiti.",
+      "source_question": "What happens if I pay my fees late?",
+      "source_answer": "Late-payment procedures depend on university policy. Contact finance for guidance."
+    },
+    "RU039": {
+      "question": "Bagaimana saya boleh mendapatkan resipi pembayaran?",
+      "answer": "Hubungi jabatan kewangan atau periksa sistem pembayaran pelajar yang diluluskan.",
+      "source_question": "How do I get a payment receipt?",
+      "source_answer": "Contact the finance department or check the approved student payment system."
+    },
+    "RU040": {
+      "question": "Boleh saya minta bayaran balik yuran sekolah?",
+      "answer": "Kebolehan pembayaran balik bergantung kepada dasar bayaran balik rasmi universiti.",
+      "source_question": "Can I request a tuition fee refund?",
+      "source_answer": "Refund eligibility depends on the university's official refund policy."
+    },
+    "RU041": {
+      "question": "Bagaimana saya memeriksa jadual kelas saya?",
+      "answer": "Periksa jadual rasmi yang disediakan oleh program atau jabatan akademik anda.",
+      "source_question": "How do I check my class timetable?",
+      "source_answer": "Check the official timetable provided by your programme or academic department."
+    },
+    "RU042": {
+      "question": "Bagaimana saya mendaftar untuk subjek?",
+      "answer": "Ikuti arahan pendaftaran subjek yang dikeluarkan oleh jabatan akademik anda.",
+      "source_question": "How do I register for subjects?",
+      "source_answer": "Follow the subject registration instructions issued by your academic department."
+    },
+    "RU043": {
+      "question": "Apakah semester?",
+      "answer": "Semester adalah tempoh pengajian akademik di mana pelajar menghadiri kelas dan menyelesaikan penilaian.",
+      "source_question": "What is a semester?",
+      "source_answer": "A semester is an academic study period during which students attend classes and complete assessments."
+    },
+    "RU044": {
+      "question": "Berapa banyak subjek yang boleh saya ambil?",
+      "answer": "Muatan pengajian yang dibenarkan bergantung kepada program dan peraturan akademik anda.",
+      "source_question": "How many subjects can I take?",
+      "source_answer": "The permitted study load depends on your programme and academic regulations."
+    },
+    "RU045": {
+      "question": "Bagaimana saya boleh menghubungi dosen saya?",
+      "answer": "Gunakan saluran komunikasi universiti rasmi atau maklumat kenalan yang disediakan dalam kursus anda.",
+      "source_question": "How do I contact my lecturer?",
+      "source_answer": "Use the official university communication channels or the contact details provided in your course."
+    },
+    "RU046": {
+      "question": "Apa yang harus saya lakukan jika saya terlepas kelas?",
+      "answer": "Beritahu jurulatih anda dan periksa semula bahan pembelajaran yang hilang.",
+      "source_question": "What should I do if I miss a class?",
+      "source_answer": "Inform your lecturer and review the missed learning materials."
+    },
+    "RU047": {
+      "question": "Bolehkah saya menukar jadual kelas saya?",
+      "answer": "Sila hubungi jabatan akademik anda mengenai perubahan jadual.",
+      "source_question": "Can I change my class schedule?",
+      "source_answer": "Please contact your academic department about timetable changes."
+    },
+    "RU048": {
+      "question": "Bagaimana saya memeriksa kehadiran saya?",
+      "answer": "Gunakan kaedah kehadiran yang disediakan oleh dosen atau jabatan akademik anda.",
+      "source_question": "How do I check my attendance?",
+      "source_answer": "Use the attendance method provided by your lecturer or academic department."
+    },
+    "RU049": {
+      "question": "Apa yang berlaku jika kehadiran saya rendah?",
+      "answer": "Keperluan dan akibatnya bergantung kepada dasar universiti.",
+      "source_question": "What happens if my attendance is low?",
+      "source_answer": "Attendance requirements and consequences depend on university policy."
+    },
+    "RU050": {
+      "question": "Bagaimana saya boleh meminta nasihat akademik?",
+      "answer": "Hubungi penyelaras program atau penasihat akademik anda.",
+      "source_question": "How do I request academic advice?",
+      "source_answer": "Contact your programme coordinator or academic advisor."
+    },
+    "RU051": {
+      "question": "Bila ujian?",
+      "answer": "Tarikh peperiksaan disediakan melalui jadual akademik rasmi.",
+      "source_question": "When are the examinations?",
+      "source_answer": "Examination dates are provided through the official academic timetable."
+    },
+    "RU052": {
+      "question": "Di mana saya boleh memeriksa jadual peperiksaan saya?",
+      "answer": "Sila lihat jadual peperiksaan rasmi yang diterbitkan oleh jabatan akademik anda.",
+      "source_question": "Where can I check my exam timetable?",
+      "source_answer": "Please refer to the official exam schedule published by your academic department."
+    },
+    "RU053": {
+      "question": "Apa yang perlu saya bawa untuk pemeriksaan?",
+      "answer": "Ikuti arahan pemeriksaan dan bawa sebarang pengenalan yang diperlukan dan bahan yang dibenarkan.",
+      "source_question": "What should I bring to an examination?",
+      "source_answer": "Follow the examination instructions and bring any required identification and permitted materials."
+    },
+    "RU054": {
+      "question": "Apa yang berlaku jika saya terlepas peperiksaan?",
+      "answer": "Hubungi jabatan akademik anda dengan segera dan jelaskan keadaan.",
+      "source_question": "What happens if I miss an exam?",
+      "source_answer": "Contact your academic department immediately and explain the circumstances."
+    },
+    "RU055": {
+      "question": "Bolehkah saya mengambil semula ujian yang gagal?",
+      "answer": "Kelayakan dan prosedur resit bergantung kepada peraturan akademik.",
+      "source_question": "Can I retake a failed examination?",
+      "source_answer": "Resit eligibility and procedures depend on the academic regulations."
+    },
+    "RU056": {
+      "question": "Bagaimana saya memeriksa hasil peperiksaan saya?",
+      "answer": "Gunakan kaedah penerbitan hasil rasmi yang dihubungi oleh universiti.",
+      "source_question": "How do I check my examination results?",
+      "source_answer": "Use the official results publication method communicated by the university."
+    },
+    "RU057": {
+      "question": "Boleh saya banding hasil peperiksaan saya?",
+      "answer": "Sila tanyakan kepada jabatan akademik mengenai prosedur rayuan hasil rasmi.",
+      "source_question": "Can I appeal my examination results?",
+      "source_answer": "Please ask the academic department about the official results appeal procedure."
+    },
+    "RU058": {
+      "question": "Apakah nilai lulus?",
+      "answer": "Keperluan lulus bergantung kepada peraturan program dan penilaian.",
+      "source_question": "What is a passing grade?",
+      "source_answer": "Passing requirements depend on the programme and assessment regulations."
+    },
+    "RU059": {
+      "question": "Bagaimana nilai akhir saya dihitung?",
+      "answer": "Gred akhir anda dihitung mengikut perpecahan penilaian dalam garis besar kursus anda.",
+      "source_question": "How is my final grade calculated?",
+      "source_answer": "Your final grade is calculated according to the assessment breakdown in your course outline."
+    },
+    "RU060": {
+      "question": "Bagaimana jika saya sakit semasa peperiksaan?",
+      "answer": "Beritahu jabatan akademik anda dengan segera dan tanyakan mengenai dokumen sokongan yang diperlukan.",
+      "source_question": "What if I am sick during an exam?",
+      "source_answer": "Notify your academic department promptly and ask about the required supporting documents."
+    },
+    "RU061": {
+      "question": "Bagaimana saya boleh mendapatkan kad pengenalan pelajar saya?",
+      "answer": "Hubungi perkhidmatan pelajar untuk mengesahkan permohonan ID pelajar atau proses pengambilan.",
+      "source_question": "How do I get my student ID card?",
+      "source_answer": "Contact student services to confirm the student ID application or collection process."
+    },
+    "RU062": {
+      "question": "Apa yang harus saya lakukan jika saya kehilangan ID pelajar saya?",
+      "answer": "Laporkan kerugian kepada perkhidmatan pelajar dan tanyakan mengenai prosedur penggantian.",
+      "source_question": "What should I do if I lose my student ID?",
+      "source_answer": "Report the loss to student services and ask about replacement procedures."
+    },
+    "RU063": {
+      "question": "Bagaimana saya memohon surat pengesahan pelajar?",
+      "answer": "Hubungi pejabat pentadbiran pelajar yang berkaitan.",
+      "source_question": "How do I request a student confirmation letter?",
+      "source_answer": "Contact the relevant student administration office."
+    },
+    "RU064": {
+      "question": "Bagaimana saya mengemas kini maklumat peribadi saya?",
+      "answer": "Ikuti prosedur kemas kini rekod pelajar rasmi.",
+      "source_question": "How do I update my personal information?",
+      "source_answer": "Follow the official student record update procedure."
+    },
+    "RU065": {
+      "question": "Di mana saya boleh mendapatkan sokongan pelajar?",
+      "answer": "Perkhidmatan pelajar boleh membimbing anda ke jabatan sokongan yang sesuai.",
+      "source_question": "Where can I get student support?",
+      "source_answer": "Student services can guide you to the appropriate support department."
+    },
+    "RU066": {
+      "question": "Bagaimana saya boleh meminta transkrip rasmi?",
+      "answer": "Sila hubungi pengendali atau jabatan pentadbiran akademik yang berkaitan.",
+      "source_question": "How do I request an official transcript?",
+      "source_answer": "Please contact the registrar or relevant academic administration department."
+    },
+    "RU067": {
+      "question": "Bagaimana saya memohon cuti cuti?",
+      "answer": "Hubungi penyelaras program anda untuk memeriksa prosedur permohonan.",
+      "source_question": "How do I apply for a leave of absence?",
+      "source_answer": "Contact your programme coordinator to check the application procedure."
+    },
+    "RU068": {
+      "question": "Bolehkah saya menarik diri dari program saya?",
+      "answer": "Sila bercakap dengan pasukan pentadbiran akademik mengenai proses penarikan rasmi.",
+      "source_question": "Can I withdraw from my programme?",
+      "source_answer": "Please speak with the academic administration team about the official withdrawal process."
+    },
+    "RU069": {
+      "question": "Bagaimana saya boleh menghantar maklum balas?",
+      "answer": "Gunakan maklum balas universiti rasmi atau saluran sokongan pelajar.",
+      "source_question": "How can I submit feedback?",
+      "source_answer": "Use the official university feedback or student support channels."
+    },
+    "RU070": {
+      "question": "Bagaimana saya membuat aduan pelajar?",
+      "answer": "Hubungi perkhidmatan pelajar untuk bertanya mengenai prosedur aduan rasmi.",
+      "source_question": "How do I make a student complaint?",
+      "source_answer": "Contact student services to ask about the formal complaint procedure."
+    },
+    "RU071": {
+      "question": "Adakah universiti mempunyai perpustakaan?",
+      "answer": "Sila periksa maklumat kemudahan kampus semasa untuk perkhidmatan perpustakaan.",
+      "source_question": "Does the university have a library?",
+      "source_answer": "Please check the current campus facilities information for library services."
+    },
+    "RU072": {
+      "question": "Bagaimana saya boleh mengakses sumber perpustakaan?",
+      "answer": "Hubungi perkhidmatan perpustakaan untuk arahan akses dan sumber yang tersedia.",
+      "source_question": "How can I access library resources?",
+      "source_answer": "Contact library services for access instructions and available resources."
+    },
+    "RU073": {
+      "question": "Adakah Wi-Fi tersedia di kampus?",
+      "answer": "Sila hubungi sokongan IT kampus untuk penerbitan dan arahan akses Wi-Fi semasa.",
+      "source_question": "Is Wi-Fi available on campus?",
+      "source_answer": "Please contact campus IT support for current Wi-Fi availability and access instructions."
+    },
+    "RU074": {
+      "question": "Adakah makmal komputer tersedia?",
+      "answer": "Periksa dengan program anda atau pentadbiran kampus untuk kebolehgunaan makmal komputer.",
+      "source_question": "Are computer labs available?",
+      "source_answer": "Check with your programme or campus administration for computer lab availability."
+    },
+    "RU075": {
+      "question": "Adakah tempat letak kereta boleh?",
+      "answer": "Sila tanyakan mengenai perancangan tempat letak kereta semasa di kampus.",
+      "source_question": "Is parking available?",
+      "source_answer": "Please enquire about current campus parking arrangements."
+    },
+    "RU076": {
+      "question": "Ada kafeteria?",
+      "answer": "Sila periksa kemudahan makanan dan restoran kampus semasa.",
+      "source_question": "Is there a cafeteria?",
+      "source_answer": "Please check the current campus food and dining facilities."
+    },
+    "RU077": {
+      "question": "Adakah bilik-bilik belajar tersedia?",
+      "answer": "Tanya perkhidmatan pelajar mengenai ruang belajar yang tersedia dan prosedur tempahan.",
+      "source_question": "Are study rooms available?",
+      "source_answer": "Ask student services about available study spaces and booking procedures."
+    },
+    "RU078": {
+      "question": "Adakah universiti menyediakan tempat tinggal?",
+      "answer": "Sila hubungi perkhidmatan pelajar untuk bertanya mengenai bantuan penginapan.",
+      "source_question": "Does the university provide accommodation?",
+      "source_answer": "Please contact student services to enquire about accommodation assistance."
+    },
+    "RU079": {
+      "question": "Adakah terdapat kemudahan rekreasi?",
+      "answer": "Periksa maklumat kemudahan kampus universiti semasa.",
+      "source_question": "Are there recreational facilities?",
+      "source_answer": "Check the university's current campus facilities information."
+    },
+    "RU080": {
+      "question": "Bagaimana saya boleh melaporkan masalah kemudahan?",
+      "answer": "Laporkan masalah kepada pentadbiran kampus atau pasukan sokongan kemudahan yang berkaitan.",
+      "source_question": "How can I report a facility problem?",
+      "source_answer": "Report the issue to campus administration or the relevant facilities support team."
+    },
+    "RU081": {
+      "question": "Bagaimana saya boleh mengakses portal pelajar?",
+      "answer": "Gunakan pautan portal pelajar rasmi yang disediakan oleh universiti.",
+      "source_question": "How do I access the student portal?",
+      "source_answer": "Use the official student portal link provided by the university."
+    },
+    "RU082": {
+      "question": "Saya lupa kata laluan portal pelajar saya. Apa yang harus saya lakukan?",
+      "answer": "Gunakan kaedah pemulihan kata laluan rasmi atau hubungi sokongan IT.",
+      "source_question": "I forgot my student portal password. What should I do?",
+      "source_answer": "Use the official password recovery method or contact IT support."
+    },
+    "RU083": {
+      "question": "Bagaimana saya boleh mengakses e-mel universiti saya?",
+      "answer": "Ikuti arahan penubuhan e-mel rasmi yang disediakan oleh IT universiti.",
+      "source_question": "How do I access my university email?",
+      "source_answer": "Follow the official email setup instructions provided by university IT."
+    },
+    "RU084": {
+      "question": "E-mel universiti saya tidak berfungsi. Apa yang harus saya lakukan?",
+      "answer": "Periksa sambungan internet dan kelayakan akaun anda, kemudian hubungi sokongan IT.",
+      "source_question": "My university email is not working. What should I do?",
+      "source_answer": "Check your internet connection and account credentials, then contact IT support."
+    },
+    "RU085": {
+      "question": "Bagaimana saya boleh menyambung ke Wi-Fi kampus?",
+      "answer": "Minta sokongan IT untuk rangkaian Wi-Fi yang diluluskan dan arahan log masuk.",
+      "source_question": "How do I connect to campus Wi-Fi?",
+      "source_answer": "Ask IT support for the approved Wi-Fi network and login instructions."
+    },
+    "RU086": {
+      "question": "Saya tidak boleh log masuk ke platform pembelajaran. Apa yang harus saya lakukan?",
+      "answer": "Periksa arahan log masuk rasmi dan hubungi sokongan IT jika masalah itu berterusan.",
+      "source_question": "I cannot log in to the learning platform. What should I do?",
+      "source_answer": "Check the official login instructions and contact IT support if the issue continues."
+    },
+    "RU087": {
+      "question": "Bolehkah saya menukar kata laluan universiti saya?",
+      "answer": "Gunakan prosedur pengurusan akaun yang diluluskan atau set semula kata laluan.",
+      "source_question": "Can I change my university password?",
+      "source_answer": "Use the approved account management or password reset procedure."
+    },
+    "RU088": {
+      "question": "Bagaimana saya melaporkan masalah teknikal?",
+      "answer": "Hubungi sokongan IT dan menerangkan masalah dan sebarang mesej ralat.",
+      "source_question": "How do I report a technical issue?",
+      "source_answer": "Contact IT support and describe the problem and any error messages."
+    },
+    "RU089": {
+      "question": "Apa yang harus saya lakukan jika akaun pelajar saya dikunci?",
+      "answer": "Hubungi sokongan IT atau ikuti proses pemulihan akaun rasmi.",
+      "source_question": "What should I do if my student account is locked?",
+      "source_answer": "Contact IT support or follow the official account recovery process."
+    },
+    "RU090": {
+      "question": "Adakah universiti boleh membantu dengan masalah komputer riba?",
+      "answer": "Sila bertanya dengan sokongan IT mengenai skop bantuan teknikal yang tersedia.",
+      "source_question": "Can the university help with laptop problems?",
+      "source_answer": "Please enquire with IT support about the scope of technical assistance available."
+    },
+    "RU091": {
+      "question": "Adakah pelajar antarabangsa boleh belajar di Universiti Raffles?",
+      "answer": "Pemohon antarabangsa boleh menghubungi kemasukan untuk memeriksa kelayakan dan ketersediaan program semasa.",
+      "source_question": "Can international students study at Raffles University?",
+      "source_answer": "International applicants can contact admissions to check current eligibility and programme availability."
+    },
+    "RU092": {
+      "question": "Bagaimana saya memohon visa pelajar?",
+      "answer": "Ikuti prosedur kemasukan antarabangsa rasmi dan permohonan pas pelajar.",
+      "source_question": "How do I apply for a student visa?",
+      "source_answer": "Follow the official international admission and student pass application procedures."
+    },
+    "RU093": {
+      "question": "Dokumen apa yang diperlukan untuk kemasukan antarabangsa?",
+      "answer": "Keperluan mungkin termasuk rekod akademik, dokumen pengenalan, dan dokumen imigresen.",
+      "source_question": "What documents are needed for international admission?",
+      "source_answer": "Requirements may include academic records, identification, and immigration documents."
+    },
+    "RU094": {
+      "question": "Berapa lama pemprosesan visa pelajar mengambil masa?",
+      "answer": "Masa pemprosesan berbeza-beza. Sila hubungi pejabat sokongan pelajar antarabangsa.",
+      "source_question": "How long does student visa processing take?",
+      "source_answer": "Processing time varies. Please consult the international student support office."
+    },
+    "RU095": {
+      "question": "Adakah pelajar antarabangsa boleh bekerja sambilan?",
+      "answer": "Pekerjaan tertakluk kepada undang-undang imigresen Malaysia dan syarat pass pelajar.",
+      "source_question": "Can international students work part-time?",
+      "source_answer": "Employment is subject to Malaysian immigration laws and student pass conditions."
+    },
+    "RU096": {
+      "question": "Adakah universiti membantu dengan penginapan?",
+      "answer": "Sila hubungi perkhidmatan pelajar mengenai panduan penginapan yang tersedia.",
+      "source_question": "Does the university help with accommodation?",
+      "source_answer": "Please contact student services about available accommodation guidance."
+    },
+    "RU097": {
+      "question": "Adakah saya perlu insurans perubatan?",
+      "answer": "Sila mengesahkan keperluan insurans kesihatan semasa dengan sokongan pelajar antarabangsa.",
+      "source_question": "Do I need medical insurance?",
+      "source_answer": "Please confirm the current health insurance requirements with international student support."
+    },
+    "RU098": {
+      "question": "Bagaimana saya memperbaharui kad pelajar saya?",
+      "answer": "Hubungi pejabat pelajar antarabangsa sebelum pas anda tamat tempoh.",
+      "source_question": "How do I renew my student pass?",
+      "source_answer": "Contact the international student office before your pass expires."
+    },
+    "RU099": {
+      "question": "Bagaimana jika pas pelajar saya tamat tempoh?",
+      "answer": "Hubungi pejabat pelajar antarabangsa dengan segera untuk mendapatkan panduan mengenai prosedur imigresen yang berkenaan.",
+      "source_question": "What if my student pass expires?",
+      "source_answer": "Contact the international student office promptly for guidance on the applicable immigration procedures."
+    },
+    "RU100": {
+      "question": "Siapa yang membantu pelajar antarabangsa?",
+      "answer": "Hubungi pasukan sokongan pelajar antarabangsa atau kemasukan melalui saluran universiti rasmi.",
+      "source_question": "Who assists international students?",
+      "source_answer": "Contact the international student support or admissions team through official university channels."
+    },
+    "RU101": {
+      "question": "Bagaimana saya memohon untuk tamat pengajian?",
+      "answer": "Presiden Universiti Raffles ialah Profesor Gabungan Greg Pritchard.",
+      "source_question": "How do I apply for graduation?",
+      "source_answer": "The president of Raffles University is Associate Professor Greg Pritchard."
+    },
+    "RU102": {
+      "question": "Bila majlis tamat pengajian?",
+      "answer": "Presiden Majlis Perwakilan Pelajar 2026 ialah Lenisha Nagalingam, seorang pelajar Akuntansi.",
+      "source_question": "When is the graduation ceremony?",
+      "source_answer": "The 2026 Student Representative Council president is Lenisha Nagalingam, an Accountancy student."
+    },
+    "RU103": {
+      "question": "Bagaimana saya tahu jika saya layak untuk tamat pengajian?",
+      "answer": "Kaunter Hal Ehwal Pelajar dan Perkhidmatan berada di Level 1 Wing Barat di kampus Medini.",
+      "source_question": "How do I know if I am eligible to graduate?",
+      "source_answer": "The Student Affairs and Services counter is on Level 1 of the West Wing at the Medini campus."
+    },
+    "RU104": {
+      "question": "Bagaimana saya boleh mendapatkan sijil saya?",
+      "answer": "Periksa dengan Perkhidmatan Pelajar dan Perkhidmatan, pasukan menangani hilang dan ditemui di kampus Medini.",
+      "source_question": "How can I collect my certificate?",
+      "source_answer": "Check with Student Affairs and Services. The team handles lost and found at the Medini campus."
+    },
+    "RU105": {
+      "question": "Bolehkah saya mendapatkan transkrip akademik saya selepas tamat pengajian?",
+      "answer": "Ya, bengkel reka bentuk di kampus Medini mempunyai kemudahan percetakan 3D.",
+      "source_question": "Can I get my academic transcript after graduation?",
+      "source_answer": "Yes. The design workshop at the Medini campus has 3D printing facilities."
+    },
+    "RU106": {
+      "question": "Bagaimana jika saya tidak dapat menghadiri graduasi?",
+      "answer": "Ya, kampus Medini mempunyai Studio Fotografi dan Videografi khusus.",
+      "source_question": "What if I cannot attend graduation?",
+      "source_answer": "Yes. The Medini campus has a dedicated Photography and Videography Studio."
+    },
+    "RU107": {
+      "question": "Adakah saya perlu membayar yuran tamat pengajian?",
+      "answer": "Ya, ada bilik jahit khusus di kampus Medini.",
+      "source_question": "Do I need to pay graduation fees?",
+      "source_answer": "Yes. There is a dedicated sewing room at the Medini campus."
+    },
+    "RU108": {
+      "question": "Bolehkah ahli keluarga menghadiri graduasi?",
+      "answer": "Ya, kampus Medini mempunyai makmal UI dan UX khusus.",
+      "source_question": "Can family members attend graduation?",
+      "source_answer": "Yes. The Medini campus has a dedicated UI and UX lab."
+    },
+    "RU109": {
+      "question": "Bagaimana saya boleh menyewa gaun tamat pengajian?",
+      "answer": "Kampus Medini mempunyai makmal psikologi, bilik terapi, dan bilik untuk pemerhatian dan perundingan.",
+      "source_question": "How do I rent a graduation gown?",
+      "source_answer": "Yes. The Medini campus has a psychology lab, a therapy room, and a room for observation and consultation."
+    },
+    "RU110": {
+      "question": "Bagaimana saya boleh mengesahkan status tamat pengajian saya?",
+      "answer": "Universiti ini secara rasmi menggunakan nama Raffles University sejak Oktober 2020.",
+      "source_question": "How can I verify my graduation status?",
+      "source_answer": "The university has officially used the name Raffles University since October 2020."
+    },
+    "RU111": {
+      "question": "Adakah universiti menyediakan sokongan latihan?",
+      "answer": "Sila hubungi penyelaras program anda mengenai keperluan latihan dan sokongan.",
+      "source_question": "Does the university provide internship support?",
+      "source_answer": "Please contact your programme coordinator about internship requirements and support."
+    },
+    "RU112": {
+      "question": "Bagaimana saya memohon untuk latihan?",
+      "answer": "Ikuti garis panduan permohonan latihan program anda.",
+      "source_question": "How do I apply for an internship?",
+      "source_answer": "Follow your programme's internship application guidelines."
+    },
+    "RU113": {
+      "question": "Adakah universiti menawarkan bimbingan kerjaya?",
+      "answer": "Sila tanya kepada perkhidmatan pelajar mengenai panduan kerjaya yang tersedia.",
+      "source_question": "Does the university offer career guidance?",
+      "source_answer": "Please enquire with student services about available career guidance."
+    },
+    "RU114": {
+      "question": "Bagaimana saya memilih topik projek tahun akhir?",
+      "answer": "Pilih topik yang selaras dengan keperluan program anda, minat, dan panduan penyelia.",
+      "source_question": "How do I choose a final year project topic?",
+      "source_answer": "Choose a topic aligned with your programme requirements, interests, and supervisor's guidance."
+    },
+    "RU115": {
+      "question": "Bagaimana saya menghantar projek tahun akhir saya?",
+      "answer": "Ikuti arahan pengawas anda dan tarikh akhir rasmi.",
+      "source_question": "How do I submit my final year project?",
+      "source_answer": "Follow your supervisor's submission instructions and official deadlines."
+    },
+    "RU116": {
+      "question": "Bagaimana saya boleh menghubungi pengawas FYP saya?",
+      "answer": "Gunakan maklumat kenalan atau kaedah komunikasi yang disediakan oleh jabatan akademik anda.",
+      "source_question": "How do I contact my FYP supervisor?",
+      "source_answer": "Use the contact information or communication method provided by your academic department."
+    },
+    "RU117": {
+      "question": "Adakah kelab pelajar tersedia?",
+      "answer": "Sila hubungi perkhidmatan pelajar untuk kelab dan aktiviti yang aktif pada masa ini.",
+      "source_question": "Are student clubs available?",
+      "source_answer": "Please check with student services for currently active clubs and activities."
+    },
+    "RU118": {
+      "question": "Bagaimana saya boleh mengambil bahagian dalam acara pelajar?",
+      "answer": "Cari pengumuman rasmi aktiviti pelajar.",
+      "source_question": "How can I participate in student events?",
+      "source_answer": "Look for official student activity announcements."
+    },
+    "RU119": {
+      "question": "Apa yang harus saya lakukan semasa kecemasan kampus?",
+      "answer": "Bergerak ke tempat yang selamat, ikuti arahan kecemasan di kampus, dan hubungi perkhidmatan kecemasan jika perlu. Di Malaysia, hubungi 999 untuk kecemasan.",
+      "source_question": "What should I do during a campus emergency?",
+      "source_answer": "Move to safety, follow campus emergency instructions, and contact emergency services when necessary. In Malaysia, call 999 for emergencies."
+    },
+    "RU120": {
+      "question": "Bagaimana saya melaporkan masalah keselamatan?",
+      "answer": "Hubungi pentadbiran kampus atau kakitangan keselamatan yang sesuai.",
+      "source_question": "How do I report a safety concern?",
+      "source_answer": "Contact campus administration or the appropriate safety personnel."
+    },
+    "RU121": {
+      "question": "Bagaimana saya boleh melawat Universiti Raffles?",
+      "answer": "Kami ingin mengalu-alukan anda ke Universiti Raffles! Kampus kami terletak di G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. Anda boleh menghubungi pasukan kami di +607 5352515 untuk bertanya mengenai mengatur lawatan kampus.",
+      "source_question": "How can I visit Raffles University?",
+      "source_answer": "We'd love to welcome you to Raffles University! Our campus is at G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. You can contact our team at +607 5352515 to enquire about arranging a campus visit."
+    },
+    "RU122": {
+      "question": "Apa alamat Universiti Raffles?",
+      "answer": "Anda boleh menemui kami di G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. Sila hubungi kami jika anda memerlukan bantuan merancang lawatan anda!",
+      "source_question": "What is the address of Raffles University?",
+      "source_answer": "You can find us at G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. Feel free to contact us if you need help planning your visit!"
+    },
+    "RU123": {
+      "question": "Siapa presiden Universiti Raffles?",
+      "answer": "Presiden Universiti Raffles adalah Profesor Gabungan Greg Pritchard.",
+      "source_question": "Who is the president of Raffles University?",
+      "source_answer": "The President of Raffles University is Associate Professor Greg Pritchard."
+    },
+    "RU124": {
+      "question": "Apakah maklumat kenalan Universiti Raffles?",
+      "answer": "Anda boleh menghubungi Raffles University di +607 5352515, atau email enquiry@raffles-university.edu.my. Bagaimana lagi saya boleh membantu?",
+      "source_question": "What are Raffles University's contact details?",
+      "source_answer": "You can contact Raffles University at +607 5352515, or email enquiry@raffles-university.edu.my. How else can I help?"
+    },
+    "RU125": {
+      "question": "Jam berapa Universiti Raffles dibuka?",
+      "answer": "Jam operasi Raffles University yang diterbitkan adalah Isnin hingga Jumaat, dari 8:30 pagi hingga 5:30 petang. Sila mengesahkan ketersediaan sebelum melawat.",
+      "source_question": "What time does Raffles University open?",
+      "source_answer": "Raffles University's published operating hours are Monday to Friday, from 8:30 AM to 5:30 PM. Please confirm availability before visiting."
+    },
+    "RU126": {
+      "question": "Siapa presiden dewan pelajar pada tahun 2026?",
+      "answer": "Presiden Majlis Perwakilan Pelajar Universiti Raffles untuk tahun 2026 ialah Lenisha Nagalingam.",
+      "source_question": "Who is the student council president in 2026?",
+      "source_answer": "The Raffles University Student Representative Council President for 2026 is Lenisha Nagalingam."
+    }
+  },
+  "zh": {
+    "RU001": {
+      "question": "拉菲尔斯大学是什么?",
+      "answer": "拉夫尔斯大学是马来西亚约霍尔的一个私立大学.",
+      "source_question": "What is Raffles University?",
+      "source_answer": "Raffles University is a private university in Johor, Malaysia."
+    },
+    "RU002": {
+      "question": "拉菲尔斯大学位于哪里?",
+      "answer": "拉菲尔斯大学位于马来西亚约霍尔.",
+      "source_question": "Where is Raffles University located?",
+      "source_answer": "Raffles University is located in Johor, Malaysia. Please check the official website for the current campus address."
+    },
+    "RU003": {
+      "question": "拉菲尔斯大学是一个私立大学吗?",
+      "answer": "是的,拉夫尔斯大学是一个私立大学.",
+      "source_question": "Is Raffles University a private university?",
+      "source_answer": "Yes, Raffles University is a private university."
+    },
+    "RU004": {
+      "question": "官方网站是什么?",
+      "answer": "您可以访问http://raffles-university.edu.my/获取大学信息.",
+      "source_question": "What is the official website?",
+      "source_answer": "You can visit https://raffles-university.edu.my/ for university information."
+    },
+    "RU005": {
+      "question": "我如何联系拉夫尔斯大学?",
+      "answer": "您可以在大学的官方网站上找到最新的联系方式.",
+      "source_question": "How can I contact Raffles University?",
+      "source_answer": "You can find the latest contact details on the university's official website."
+    },
+    "RU006": {
+      "question": "大学工作时间是多少?",
+      "answer": "工作时间可能因部门而异,请联系大学确认.",
+      "source_question": "What are the university operating hours?",
+      "source_answer": "Operating hours may differ by department. Please contact the university to confirm."
+    },
+    "RU007": {
+      "question": "我可以去校园吗?",
+      "answer": "您可以联系大学询问校园访问情况.",
+      "source_question": "Can I visit the campus?",
+      "source_answer": "You can contact the university to enquire about campus visits."
+    },
+    "RU008": {
+      "question": "拉菲尔斯大学是否提供高等教育课程?",
+      "answer": "是的,大学提供高等教育课程. 请查看官方课程列表.",
+      "source_question": "Does Raffles University offer higher education programmes?",
+      "source_answer": "Yes, the university offers higher education programmes. Please check the official programme listings."
+    },
+    "RU009": {
+      "question": "我如何获取有关大学的信息?",
+      "answer": "您可以查看官方网站或联系招生团队.",
+      "source_question": "How can I get information about the university?",
+      "source_answer": "You can explore the official website or contact the admissions team."
+    },
+    "RU010": {
+      "question": "父母可以联系大学吗?",
+      "answer": "是的,父母可以与大学联系,",
+      "source_question": "Can parents contact the university?",
+      "source_answer": "Yes. Parents can contact the university for general information, subject to student privacy rules."
+    },
+    "RU011": {
+      "question": "我如何申请拉夫尔斯大学?",
+      "answer": "访问大学的正式招生页面,查看申请程序和所需文件.",
+      "source_question": "How do I apply to Raffles University?",
+      "source_answer": "Visit the university's official admissions page to check the application process and required documents."
+    },
+    "RU012": {
+      "question": "我可以在网上申请吗?",
+      "answer": "请查看官方招生页面,查看可用的申请方法.",
+      "source_question": "Can I apply online?",
+      "source_answer": "Please check the official admissions page for available application methods."
+    },
+    "RU013": {
+      "question": "进入的条件是什么?",
+      "answer": "入学要求取决于您选择的课程和资格.",
+      "source_question": "What are the entry requirements?",
+      "source_answer": "Entry requirements depend on your chosen programme and qualifications."
+    },
+    "RU014": {
+      "question": "接下来的摄入时间是什么时候?",
+      "answer": "请联系录取人员,了解最新的录取日期.",
+      "source_question": "When is the next intake?",
+      "source_answer": "Please contact admissions for the latest intake dates."
+    },
+    "RU015": {
+      "question": "需要哪些文件才能入学?",
+      "answer": "常见文件包括身份证明和学术文本. 确认招生的完整列表.",
+      "source_question": "What documents are needed for admission?",
+      "source_answer": "Common documents include identification and academic transcripts. Confirm the full list with admissions."
+    },
+    "RU016": {
+      "question": "国际学生可以申请吗?",
+      "answer": "国际申请人可以询问可用的方案和入学要求.",
+      "source_question": "Can international students apply?",
+      "source_answer": "International applicants can enquire about available programmes and admission requirements."
+    },
+    "RU017": {
+      "question": "申请需要多长时间?",
+      "answer": "处理时间取决于申请和文件验证.",
+      "source_question": "How long does an application take?",
+      "source_answer": "Processing times depend on the application and document verification."
+    },
+    "RU018": {
+      "question": "我如何查看我的申请状态?",
+      "answer": "通过官方通讯道联系招生团队.",
+      "source_question": "How can I check my application status?",
+      "source_answer": "Contact the admissions team through the official communication channels."
+    },
+    "RU019": {
+      "question": "我可以改变我选择的计划吗?",
+      "answer": "请问录取人员是否可以在您目前的申请阶段改变课程.",
+      "source_question": "Can I change my chosen programme?",
+      "source_answer": "Please ask admissions whether a programme change is possible at your current application stage."
+    },
+    "RU020": {
+      "question": "我应该联系谁?",
+      "answer": "招生团队可以帮助您申请,申请资格和入学信息.",
+      "source_question": "Who should I contact about admission?",
+      "source_answer": "The admissions team can assist you with applications, programme eligibility, and intake information."
+    },
+    "RU021": {
+      "question": "有哪些课程?",
+      "answer": "您可以在拉菲尔斯大学官方网站上查看最新的课程.",
+      "source_question": "What courses are available?",
+      "source_answer": "You can explore the latest programmes on the official Raffles University website."
+    },
+    "RU022": {
+      "question": "大学是否提供本科学位?",
+      "answer": "请查看目前的本科课程列表.",
+      "source_question": "Does the university offer undergraduate degrees?",
+      "source_answer": "Please check the current undergraduate programme listings."
+    },
+    "RU023": {
+      "question": "大学是否提供研究生学位?",
+      "answer": "请查看目前的研究生课程列表.",
+      "source_question": "Does the university offer postgraduate degrees?",
+      "source_answer": "Please review the current postgraduate programme listings."
+    },
+    "RU024": {
+      "question": "毕业生课程可用吗?",
+      "answer": "请参阅大学目前的课程目录.",
+      "source_question": "Are diploma programmes available?",
+      "source_answer": "Please refer to the university's current programme catalogue."
+    },
+    "RU025": {
+      "question": "大学是否提供商业课程?",
+      "answer": "查看目前可用的商业课程的官方课程目录.",
+      "source_question": "Does the university offer business programmes?",
+      "source_answer": "Check the official programme catalogue for currently available business-related courses."
+    },
+    "RU026": {
+      "question": "大学是否提供设计课程?",
+      "answer": "请查看与设计相关的当前方案列表.",
+      "source_question": "Does the university offer design programmes?",
+      "source_answer": "Please review the current design-related programme listings."
+    },
+    "RU027": {
+      "question": "计算机科学课程可用吗?",
+      "answer": "请查看当前的计算机相关项目列表和入学要求.",
+      "source_question": "Are computer science programmes available?",
+      "source_answer": "Please check the current computing-related programme listings and entry requirements."
+    },
+    "RU028": {
+      "question": "一个学位课程需要多长时间?",
+      "answer": "课程的持续时间取决于资格,学习模式和课程.",
+      "source_question": "How long does a degree programme take?",
+      "source_answer": "Programme duration depends on the qualification, study mode, and curriculum."
+    },
+    "RU029": {
+      "question": "我可以兼职学习吗?",
+      "answer": "请问招生人员哪些项目支持兼职学习.",
+      "source_question": "Can I study part-time?",
+      "source_answer": "Please ask admissions which programmes support part-time study."
+    },
+    "RU030": {
+      "question": "我如何选择合适的课程?",
+      "answer": "考虑您的兴趣,资格,职业目标以及课程课程.",
+      "source_question": "How do I choose a suitable programme?",
+      "source_answer": "Consider your interests, qualifications, career goals, and the programme curriculum."
+    },
+    "RU031": {
+      "question": "学费是多少?",
+      "answer": "学费根据课程和入学费有所不同,请要求最新的学费时间表.",
+      "source_question": "How much are the tuition fees?",
+      "source_answer": "Tuition fees vary by programme and intake. Please request the latest fee schedule."
+    },
+    "RU032": {
+      "question": "在哪里可以查看我的学费?",
+      "answer": "请查看您的官方费用报表或联系财务部门.",
+      "source_question": "Where can I check my tuition fees?",
+      "source_answer": "Please refer to your official fee statement or contact the finance department."
+    },
+    "RU033": {
+      "question": "我如何支付学费?",
+      "answer": "请按照您的官方费用说明中列出的批准的支付方法.",
+      "source_question": "How can I pay my tuition fees?",
+      "source_answer": "Please follow the approved payment methods listed in your official fee instructions."
+    },
+    "RU034": {
+      "question": "我可以分支付学费吗?",
+      "answer": "请联系财务部门,了解可用的支付安排.",
+      "source_question": "Can I pay tuition fees in instalments?",
+      "source_answer": "Please contact the finance department about available payment arrangements."
+    },
+    "RU035": {
+      "question": "大学提供奖学金吗?",
+      "answer": "您可以查询目前可用的奖学金及其资格要求.",
+      "source_question": "Does the university offer scholarships?",
+      "source_answer": "You can enquire about currently available scholarships and their eligibility requirements."
+    },
+    "RU036": {
+      "question": "我如何申请奖学金?",
+      "answer": "在大学查看奖学金申请要求和截止日期.",
+      "source_question": "How do I apply for a scholarship?",
+      "source_answer": "Check the scholarship application requirements and deadlines with the university."
+    },
+    "RU037": {
+      "question": "国际学生有奖学金吗?",
+      "answer": "请询问国际申请人获得奖学金的资格.",
+      "source_question": "Are there scholarships for international students?",
+      "source_answer": "Please ask admissions about scholarship eligibility for international applicants."
+    },
+    "RU038": {
+      "question": "如果我迟到支付费用会怎么办?",
+      "answer": "延迟支付程序取决于大学政策.",
+      "source_question": "What happens if I pay my fees late?",
+      "source_answer": "Late-payment procedures depend on university policy. Contact finance for guidance."
+    },
+    "RU039": {
+      "question": "我如何获得支付证明?",
+      "answer": "联系财务部门或查看已批准的学生支付系统.",
+      "source_question": "How do I get a payment receipt?",
+      "source_answer": "Contact the finance department or check the approved student payment system."
+    },
+    "RU040": {
+      "question": "我可以要求退学费吗?",
+      "answer": "退款资格取决于大学的官方退款政策.",
+      "source_question": "Can I request a tuition fee refund?",
+      "source_answer": "Refund eligibility depends on the university's official refund policy."
+    },
+    "RU041": {
+      "question": "我如何检查课程?",
+      "answer": "查看您的课程或学术部门提供的官方时间表.",
+      "source_question": "How do I check my class timetable?",
+      "source_answer": "Check the official timetable provided by your programme or academic department."
+    },
+    "RU042": {
+      "question": "我如何注册科目?",
+      "answer": "按照学术部门的学科注册说明.",
+      "source_question": "How do I register for subjects?",
+      "source_answer": "Follow the subject registration instructions issued by your academic department."
+    },
+    "RU043": {
+      "question": "一个学期是什么?",
+      "answer": "一学期是学生参加课程和完成评估的学术学习期.",
+      "source_question": "What is a semester?",
+      "source_answer": "A semester is an academic study period during which students attend classes and complete assessments."
+    },
+    "RU044": {
+      "question": "我可以接受多少科目?",
+      "answer": "允许的学习负载取决于您的课程和学术规则.",
+      "source_question": "How many subjects can I take?",
+      "source_answer": "The permitted study load depends on your programme and academic regulations."
+    },
+    "RU045": {
+      "question": "我如何联系我的讲师?",
+      "answer": "使用大学官方通讯道或课程中提供的联系方式.",
+      "source_question": "How do I contact my lecturer?",
+      "source_answer": "Use the official university communication channels or the contact details provided in your course."
+    },
+    "RU046": {
+      "question": "如果我错过课时,我应该怎么办?",
+      "answer": "通知讲师,并审查错过的学习材料.",
+      "source_question": "What should I do if I miss a class?",
+      "source_answer": "Inform your lecturer and review the missed learning materials."
+    },
+    "RU047": {
+      "question": "我可以改变课程吗?",
+      "answer": "关于时间表变更,请联系学术部门.",
+      "source_question": "Can I change my class schedule?",
+      "source_answer": "Please contact your academic department about timetable changes."
+    },
+    "RU048": {
+      "question": "我如何检查我的出席率?",
+      "answer": "使用您的讲师或学术部门提供的出席方法.",
+      "source_question": "How do I check my attendance?",
+      "source_answer": "Use the attendance method provided by your lecturer or academic department."
+    },
+    "RU049": {
+      "question": "如果我的出席率低,会发生什么?",
+      "answer": "学历要求和后果取决于大学政策.",
+      "source_question": "What happens if my attendance is low?",
+      "source_answer": "Attendance requirements and consequences depend on university policy."
+    },
+    "RU050": {
+      "question": "我如何要求学术建议?",
+      "answer": "联系您的课程协调员或学术顾问.",
+      "source_question": "How do I request academic advice?",
+      "source_answer": "Contact your programme coordinator or academic advisor."
+    },
+    "RU051": {
+      "question": "检查是什么时候?",
+      "answer": "通过官方学术时间表提供考试日期.",
+      "source_question": "When are the examinations?",
+      "source_answer": "Examination dates are provided through the official academic timetable."
+    },
+    "RU052": {
+      "question": "在哪里可以查看考试时间表?",
+      "answer": "请查看您的学术部门公布的官方考试时间表.",
+      "source_question": "Where can I check my exam timetable?",
+      "source_answer": "Please refer to the official exam schedule published by your academic department."
+    },
+    "RU053": {
+      "question": "我应该带什么来检查?",
+      "answer": "按照检查说明,并携带所需的标识和允许的材料.",
+      "source_question": "What should I bring to an examination?",
+      "source_answer": "Follow the examination instructions and bring any required identification and permitted materials."
+    },
+    "RU054": {
+      "question": "如果我错过考试会怎么办?",
+      "answer": "立即联系你的学术部门,并解释情况.",
+      "source_question": "What happens if I miss an exam?",
+      "source_answer": "Contact your academic department immediately and explain the circumstances."
+    },
+    "RU055": {
+      "question": "我可以再做一次失败的考试吗?",
+      "answer": "复习资格和程序取决于学术规则.",
+      "source_question": "Can I retake a failed examination?",
+      "source_answer": "Resit eligibility and procedures depend on the academic regulations."
+    },
+    "RU056": {
+      "question": "我如何检查考试结果?",
+      "answer": "使用大学公布的官方结果公布方法.",
+      "source_question": "How do I check my examination results?",
+      "source_answer": "Use the official results publication method communicated by the university."
+    },
+    "RU057": {
+      "question": "我可以上诉考试结果吗?",
+      "answer": "请询问学术部门关于官方结果上诉程序.",
+      "source_question": "Can I appeal my examination results?",
+      "source_answer": "Please ask the academic department about the official results appeal procedure."
+    },
+    "RU058": {
+      "question": "合格的成绩是什么?",
+      "answer": "通过要求取决于方案和评估规则.",
+      "source_question": "What is a passing grade?",
+      "source_answer": "Passing requirements depend on the programme and assessment regulations."
+    },
+    "RU059": {
+      "question": "我最后的成绩是如何计算的?",
+      "answer": "您的最终成绩是根据您的课程概述中的评估分类计算的.",
+      "source_question": "How is my final grade calculated?",
+      "source_answer": "Your final grade is calculated according to the assessment breakdown in your course outline."
+    },
+    "RU060": {
+      "question": "如果我在考试期间生病呢?",
+      "answer": "立即通知您的学术部门,并询问所需的证据.",
+      "source_question": "What if I am sick during an exam?",
+      "source_answer": "Notify your academic department promptly and ask about the required supporting documents."
+    },
+    "RU061": {
+      "question": "我如何获得学生身份证?",
+      "answer": "联系学生服务,确认学生身份证申请或收集过程.",
+      "source_question": "How do I get my student ID card?",
+      "source_answer": "Contact student services to confirm the student ID application or collection process."
+    },
+    "RU062": {
+      "question": "如果我失去了学生身份证,我应该怎么办?",
+      "answer": "报告损失给学生服务,询问取代程序.",
+      "source_question": "What should I do if I lose my student ID?",
+      "source_answer": "Report the loss to student services and ask about replacement procedures."
+    },
+    "RU063": {
+      "question": "我如何申请学生证书?",
+      "answer": "联系有关学生管理局.",
+      "source_question": "How do I request a student confirmation letter?",
+      "source_answer": "Contact the relevant student administration office."
+    },
+    "RU064": {
+      "question": "我如何更新我的个人信息?",
+      "answer": "按照官方的学生记录更新程序.",
+      "source_question": "How do I update my personal information?",
+      "source_answer": "Follow the official student record update procedure."
+    },
+    "RU065": {
+      "question": "我可以从哪里获得学生支持?",
+      "answer": "学生服务可以引导您到适当的支持部门.",
+      "source_question": "Where can I get student support?",
+      "source_answer": "Student services can guide you to the appropriate support department."
+    },
+    "RU066": {
+      "question": "我如何要求正式的转录?",
+      "answer": "请联系注册官或相关学术管理部门.",
+      "source_question": "How do I request an official transcript?",
+      "source_answer": "Please contact the registrar or relevant academic administration department."
+    },
+    "RU067": {
+      "question": "我如何申请休假?",
+      "answer": "联系您的项目协调员,查看申请程序.",
+      "source_question": "How do I apply for a leave of absence?",
+      "source_answer": "Contact your programme coordinator to check the application procedure."
+    },
+    "RU068": {
+      "question": "我可以退出我的计划吗?",
+      "answer": "请与学术管理团队谈谈官方退出程序.",
+      "source_question": "Can I withdraw from my programme?",
+      "source_answer": "Please speak with the academic administration team about the official withdrawal process."
+    },
+    "RU069": {
+      "question": "我如何提交反?",
+      "answer": "使用官方大学反或学生支持道.",
+      "source_question": "How can I submit feedback?",
+      "source_answer": "Use the official university feedback or student support channels."
+    },
+    "RU070": {
+      "question": "我如何提出学生投诉?",
+      "answer": "联系学生服务,询问有关正式投诉程序.",
+      "source_question": "How do I make a student complaint?",
+      "source_answer": "Contact student services to ask about the formal complaint procedure."
+    },
+    "RU071": {
+      "question": "大学有没有图书馆?",
+      "answer": "请查看现有校园设施的图书馆服务信息.",
+      "source_question": "Does the university have a library?",
+      "source_answer": "Please check the current campus facilities information for library services."
+    },
+    "RU072": {
+      "question": "我如何获取图书馆资源?",
+      "answer": "联系图书馆服务提供访问说明和可用资源.",
+      "source_question": "How can I access library resources?",
+      "source_answer": "Contact library services for access instructions and available resources."
+    },
+    "RU073": {
+      "question": "校园里有没有Wi-Fi?",
+      "answer": "请联系校园IT支持,了解目前的Wi-Fi可用性和访问说明.",
+      "source_question": "Is Wi-Fi available on campus?",
+      "source_answer": "Please contact campus IT support for current Wi-Fi availability and access instructions."
+    },
+    "RU074": {
+      "question": "电脑实验室是否可用?",
+      "answer": "查询您的课程或校园管理人员是否可用电脑实验室.",
+      "source_question": "Are computer labs available?",
+      "source_answer": "Check with your programme or campus administration for computer lab availability."
+    },
+    "RU075": {
+      "question": "有没有停车位?",
+      "answer": "请询问校园目前的停车安排.",
+      "source_question": "Is parking available?",
+      "source_answer": "Please enquire about current campus parking arrangements."
+    },
+    "RU076": {
+      "question": "有没有咖啡馆?",
+      "answer": "请查看现有的校园餐饮设施.",
+      "source_question": "Is there a cafeteria?",
+      "source_answer": "Please check the current campus food and dining facilities."
+    },
+    "RU077": {
+      "question": "有没有学习室?",
+      "answer": "询问学生服务有关可用的学习空间和预订程序.",
+      "source_question": "Are study rooms available?",
+      "source_answer": "Ask student services about available study spaces and booking procedures."
+    },
+    "RU078": {
+      "question": "大学是否提供住宿?",
+      "answer": "请联系学生服务,询问住宿援助.",
+      "source_question": "Does the university provide accommodation?",
+      "source_answer": "Please contact student services to enquire about accommodation assistance."
+    },
+    "RU079": {
+      "question": "有没有娱乐设施?",
+      "answer": "查看大学目前的校园设施信息.",
+      "source_question": "Are there recreational facilities?",
+      "source_answer": "Check the university's current campus facilities information."
+    },
+    "RU080": {
+      "question": "我如何报告设施问题?",
+      "answer": "报告问题给校园管理部门或相关设施支持团队.",
+      "source_question": "How can I report a facility problem?",
+      "source_answer": "Report the issue to campus administration or the relevant facilities support team."
+    },
+    "RU081": {
+      "question": "我如何访问学生门户?",
+      "answer": "使用大学提供的官方学生门户链接.",
+      "source_question": "How do I access the student portal?",
+      "source_answer": "Use the official student portal link provided by the university."
+    },
+    "RU082": {
+      "question": "我忘了学生门口密码.我该怎么办?",
+      "answer": "使用官方密码恢复方法或联系IT支持.",
+      "source_question": "I forgot my student portal password. What should I do?",
+      "source_answer": "Use the official password recovery method or contact IT support."
+    },
+    "RU083": {
+      "question": "我如何访问我的大学电子邮件?",
+      "answer": "按照大学IT提供的官方电子邮件设置说明.",
+      "source_question": "How do I access my university email?",
+      "source_answer": "Follow the official email setup instructions provided by university IT."
+    },
+    "RU084": {
+      "question": "我大学的电子邮件没有工作.我该怎么办?",
+      "answer": "检查您的互联网连接和帐户凭证,然后联系IT支持.",
+      "source_question": "My university email is not working. What should I do?",
+      "source_answer": "Check your internet connection and account credentials, then contact IT support."
+    },
+    "RU085": {
+      "question": "我如何连接到校园Wi-Fi?",
+      "answer": "询问已批准的Wi-Fi网络和登录说明.",
+      "source_question": "How do I connect to campus Wi-Fi?",
+      "source_answer": "Ask IT support for the approved Wi-Fi network and login instructions."
+    },
+    "RU086": {
+      "question": "我无法登录学习平台.我该怎么办?",
+      "answer": "如果问题持续,请查看官方登录说明,并联系IT支持.",
+      "source_question": "I cannot log in to the learning platform. What should I do?",
+      "source_answer": "Check the official login instructions and contact IT support if the issue continues."
+    },
+    "RU087": {
+      "question": "我可以改变大学密码吗?",
+      "answer": "使用已批准的帐户管理或重置密码程序.",
+      "source_question": "Can I change my university password?",
+      "source_answer": "Use the approved account management or password reset procedure."
+    },
+    "RU088": {
+      "question": "我如何报告技术问题?",
+      "answer": "联系IT支持,并描述问题和任何错误信息.",
+      "source_question": "How do I report a technical issue?",
+      "source_answer": "Contact IT support and describe the problem and any error messages."
+    },
+    "RU089": {
+      "question": "如果我的学生账户被锁定,我应该怎么办?",
+      "answer": "联系IT支持或跟随官方账户恢复程序.",
+      "source_question": "What should I do if my student account is locked?",
+      "source_answer": "Contact IT support or follow the official account recovery process."
+    },
+    "RU090": {
+      "question": "大学能帮你解决笔记本电脑问题吗?",
+      "answer": "请向IT支持询问可用的技术援助范围.",
+      "source_question": "Can the university help with laptop problems?",
+      "source_answer": "Please enquire with IT support about the scope of technical assistance available."
+    },
+    "RU091": {
+      "question": "国际学生可以在拉菲尔斯大学学习吗?",
+      "answer": "国际申请人可以联系录取机构,以检查目前的资格和方案可用性.",
+      "source_question": "Can international students study at Raffles University?",
+      "source_answer": "International applicants can contact admissions to check current eligibility and programme availability."
+    },
+    "RU092": {
+      "question": "我如何申请学生签证?",
+      "answer": "遵循官方国际入学和学生通证申请程序.",
+      "source_question": "How do I apply for a student visa?",
+      "source_answer": "Follow the official international admission and student pass application procedures."
+    },
+    "RU093": {
+      "question": "国际入学需要哪些文件?",
+      "answer": "要求可能包括学术记录,身份证和移民文件.",
+      "source_question": "What documents are needed for international admission?",
+      "source_answer": "Requirements may include academic records, identification, and immigration documents."
+    },
+    "RU094": {
+      "question": "学生签证需要多长时间?",
+      "answer": "请咨询国际学生支持办公室.",
+      "source_question": "How long does student visa processing take?",
+      "source_answer": "Processing time varies. Please consult the international student support office."
+    },
+    "RU095": {
+      "question": "国际学生可以兼职工作吗?",
+      "answer": "马来西亚的移民法和学生签证条件.",
+      "source_question": "Can international students work part-time?",
+      "source_answer": "Employment is subject to Malaysian immigration laws and student pass conditions."
+    },
+    "RU096": {
+      "question": "大学有助于住宿吗?",
+      "answer": "请联系学生服务,了解可用的住宿指南.",
+      "source_question": "Does the university help with accommodation?",
+      "source_answer": "Please contact student services about available accommodation guidance."
+    },
+    "RU097": {
+      "question": "我需要医疗保险吗?",
+      "answer": "请通过国际学生支持确认目前的医疗保险要求.",
+      "source_question": "Do I need medical insurance?",
+      "source_answer": "Please confirm the current health insurance requirements with international student support."
+    },
+    "RU098": {
+      "question": "我如何续签学生证?",
+      "answer": "在签证过期之前,请联系国际学生办公室.",
+      "source_question": "How do I renew my student pass?",
+      "source_answer": "Contact the international student office before your pass expires."
+    },
+    "RU099": {
+      "question": "如果我的学生证过期呢?",
+      "answer": "立即联系国际学生办公室,获取有关适用的移民程序的指导.",
+      "source_question": "What if my student pass expires?",
+      "source_answer": "Contact the international student office promptly for guidance on the applicable immigration procedures."
+    },
+    "RU100": {
+      "question": "谁帮助国际学生?",
+      "answer": "通过官方的大学道联系国际学生支持或招生团队.",
+      "source_question": "Who assists international students?",
+      "source_answer": "Contact the international student support or admissions team through official university channels."
+    },
+    "RU101": {
+      "question": "我如何申请毕业?",
+      "answer": "拉菲尔斯大学的校长是格雷格·普里查德副教授.",
+      "source_question": "How do I apply for graduation?",
+      "source_answer": "The president of Raffles University is Associate Professor Greg Pritchard."
+    },
+    "RU102": {
+      "question": "毕业典礼是什么时候?",
+      "answer": "2026年学生代表委员会主席是列尼莎·纳加林姆 (Lenisha Nagalingam),一名会计学学生.",
+      "source_question": "When is the graduation ceremony?",
+      "source_answer": "The 2026 Student Representative Council president is Lenisha Nagalingam, an Accountancy student."
+    },
+    "RU103": {
+      "question": "我如何知道我是否有资格毕业?",
+      "answer": "学生事务和服务柜台位于梅迪尼校园西翼1层.",
+      "source_question": "How do I know if I am eligible to graduate?",
+      "source_answer": "The Student Affairs and Services counter is on Level 1 of the West Wing at the Medini campus."
+    },
+    "RU104": {
+      "question": "我怎么能收到证书呢?",
+      "answer": "查看学生事务和服务. 团队在梅迪尼校园处理失踪和发现.",
+      "source_question": "How can I collect my certificate?",
+      "source_answer": "Check with Student Affairs and Services. The team handles lost and found at the Medini campus."
+    },
+    "RU105": {
+      "question": "毕业后,我可以拿到学术表吗?",
+      "answer": "是的,梅迪尼校园的设计车间有3D打印设施.",
+      "source_question": "Can I get my academic transcript after graduation?",
+      "source_answer": "Yes. The design workshop at the Medini campus has 3D printing facilities."
+    },
+    "RU106": {
+      "question": "如果我不能参加毕业生会怎么办?",
+      "answer": "是的,梅迪尼校园有一个专门的摄影和录像工作室.",
+      "source_question": "What if I cannot attend graduation?",
+      "source_answer": "Yes. The Medini campus has a dedicated Photography and Videography Studio."
+    },
+    "RU107": {
+      "question": "我需要支付毕业费吗?",
+      "answer": "梅迪尼校园有一个专门的房.",
+      "source_question": "Do I need to pay graduation fees?",
+      "source_answer": "Yes. There is a dedicated sewing room at the Medini campus."
+    },
+    "RU108": {
+      "question": "家庭成员可以参加毕业生吗?",
+      "answer": "是的,梅迪尼校园有一个专门的UI和UX实验室.",
+      "source_question": "Can family members attend graduation?",
+      "source_answer": "Yes. The Medini campus has a dedicated UI and UX lab."
+    },
+    "RU109": {
+      "question": "我怎么租一个毕业服呢?",
+      "answer": "梅迪尼校园有一个心理学实验室,一个治疗室,一个观察和咨询室.",
+      "source_question": "How do I rent a graduation gown?",
+      "source_answer": "Yes. The Medini campus has a psychology lab, a therapy room, and a room for observation and consultation."
+    },
+    "RU110": {
+      "question": "我如何验证我的毕业状态?",
+      "answer": "自2020年10月以来,该大学正式使用了拉夫尔斯大学名称.",
+      "source_question": "How can I verify my graduation status?",
+      "source_answer": "The university has officially used the name Raffles University since October 2020."
+    },
+    "RU111": {
+      "question": "大学是否提供实习支持?",
+      "answer": "请联系您的课程协调员,了解实习要求和支持.",
+      "source_question": "Does the university provide internship support?",
+      "source_answer": "Please contact your programme coordinator about internship requirements and support."
+    },
+    "RU112": {
+      "question": "我如何申请实习?",
+      "answer": "按照您的课程的实习申请指南.",
+      "source_question": "How do I apply for an internship?",
+      "source_answer": "Follow your programme's internship application guidelines."
+    },
+    "RU113": {
+      "question": "大学是否提供职业指导?",
+      "answer": "请向学生服务询问可用的职业指导.",
+      "source_question": "Does the university offer career guidance?",
+      "source_answer": "Please enquire with student services about available career guidance."
+    },
+    "RU114": {
+      "question": "我如何选择最后一年项目主题?",
+      "answer": "选择一个符合您的课程要求,兴趣和监督者的指导的主题.",
+      "source_question": "How do I choose a final year project topic?",
+      "source_answer": "Choose a topic aligned with your programme requirements, interests, and supervisor's guidance."
+    },
+    "RU115": {
+      "question": "我如何提交最后一年的项目?",
+      "answer": "按照你的监督员的提交说明和官方截止日期.",
+      "source_question": "How do I submit my final year project?",
+      "source_answer": "Follow your supervisor's submission instructions and official deadlines."
+    },
+    "RU116": {
+      "question": "我如何联系我的FYP监督员?",
+      "answer": "使用您的学术部门提供的联系信息或沟通方法.",
+      "source_question": "How do I contact my FYP supervisor?",
+      "source_answer": "Use the contact information or communication method provided by your academic department."
+    },
+    "RU117": {
+      "question": "有没有学生俱乐部?",
+      "answer": "请咨询学生服务,查看目前活动的俱乐部和活动.",
+      "source_question": "Are student clubs available?",
+      "source_answer": "Please check with student services for currently active clubs and activities."
+    },
+    "RU118": {
+      "question": "我如何参与学生活动?",
+      "answer": "查看官方的学生活动公告.",
+      "source_question": "How can I participate in student events?",
+      "source_answer": "Look for official student activity announcements."
+    },
+    "RU119": {
+      "question": "在校园紧急情况下,我应该怎么办?",
+      "answer": "在马来西亚,打电话给9999紧急情况.",
+      "source_question": "What should I do during a campus emergency?",
+      "source_answer": "Move to safety, follow campus emergency instructions, and contact emergency services when necessary. In Malaysia, call 999 for emergencies."
+    },
+    "RU120": {
+      "question": "我如何报告安全问题?",
+      "answer": "联系校园管理局或适当的安全人员.",
+      "source_question": "How do I report a safety concern?",
+      "source_answer": "Contact campus administration or the appropriate safety personnel."
+    },
+    "RU121": {
+      "question": "我怎么可以去拉夫尔斯大学?",
+      "answer": "我们很高兴欢迎您来到拉菲尔斯大学!我们的校园位于G-05,Medini 7,Jalan Medini Sentral 5,Bandar Medini Iskandar Malaysia,79250 Iskandar Puteri,Johor,马来西亚.您可以联系我们的团队在+607 5352515查询关于安排校园访问.",
+      "source_question": "How can I visit Raffles University?",
+      "source_answer": "We'd love to welcome you to Raffles University! Our campus is at G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. You can contact our team at +607 5352515 to enquire about arranging a campus visit."
+    },
+    "RU122": {
+      "question": "拉菲尔斯大学的地址是什么?",
+      "answer": "您可以在G-05,Medini 7,Jalan Medini Sentral 5,Bandar Medini Iskandar Malaysia,79250 Iskandar Puteri,Johor,马来西亚找到我们.",
+      "source_question": "What is the address of Raffles University?",
+      "source_answer": "You can find us at G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. Feel free to contact us if you need help planning your visit!"
+    },
+    "RU123": {
+      "question": "拉菲尔斯大学的校长是谁?",
+      "answer": "拉菲尔斯大学的校长是格雷格·普里查德副教授.",
+      "source_question": "Who is the president of Raffles University?",
+      "source_answer": "The President of Raffles University is Associate Professor Greg Pritchard."
+    },
+    "RU124": {
+      "question": "拉菲尔斯大学的联系方式是什么?",
+      "answer": "您可以联系拉夫尔斯大学在+607 5352515,或发邮件查询@raffles-university.edu.my.",
+      "source_question": "What are Raffles University's contact details?",
+      "source_answer": "You can contact Raffles University at +607 5352515, or email enquiry@raffles-university.edu.my. How else can I help?"
+    },
+    "RU125": {
+      "question": "拉菲尔斯大学什么时候开学?",
+      "answer": "拉菲尔斯大学公布的运营时间是周一至周五,从早上8点30分到下午5点30分.",
+      "source_question": "What time does Raffles University open?",
+      "source_answer": "Raffles University's published operating hours are Monday to Friday, from 8:30 AM to 5:30 PM. Please confirm availability before visiting."
+    },
+    "RU126": {
+      "question": "2026年学生委员会主席是谁?",
+      "answer": "2026年拉菲尔斯大学学生代表委员会主席是列尼莎·纳加林.",
+      "source_question": "Who is the student council president in 2026?",
+      "source_answer": "The Raffles University Student Representative Council President for 2026 is Lenisha Nagalingam."
+    }
+  },
+  "ta": {
+    "RU001": {
+      "question": "ரஃபிள்ஸ் பல்கலைக்கழகம் என்றால் என்ன?",
+      "answer": "ரஃபிள்ஸ் பல்கலைக்கழகம் மலேசியாவின் ஜோஹோரில் உள்ள ஒரு தனியார் பல்கலைக்கழகம்.",
+      "source_question": "What is Raffles University?",
+      "source_answer": "Raffles University is a private university in Johor, Malaysia."
+    },
+    "RU002": {
+      "question": "ரஃப்ல்ஸ் பல்கலைக்கழகம் எங்கே அமைந்துள்ளது?",
+      "answer": "மலேசியாவின் ஜோஹோரில் உள்ள ரஃபிள்ஸ் பல்கலைக்கழகம். தற்போதைய வளாக முகவரியை அதிகாரப்பூர்வ இணையதளத்தில் பார்க்கவும்.",
+      "source_question": "Where is Raffles University located?",
+      "source_answer": "Raffles University is located in Johor, Malaysia. Please check the official website for the current campus address."
+    },
+    "RU003": {
+      "question": "ரஃபிள்ஸ் பல்கலைக்கழகம் தனியார் பல்கலைக்கழகம்?",
+      "answer": "ஆம், ரஃப்லஸ் பல்கலைக்கழகம் ஒரு தனியார் பல்கலைக்கழகம்.",
+      "source_question": "Is Raffles University a private university?",
+      "source_answer": "Yes, Raffles University is a private university."
+    },
+    "RU004": {
+      "question": "அதிகாரப்பூர்வ இணையதளம் எது?",
+      "answer": "நீங்கள் https://raffles-university.edu.my/ஐப் பார்வையிடலாம் பல்கலைக்கழகத் தகவலுக்கு.",
+      "source_question": "What is the official website?",
+      "source_answer": "You can visit https://raffles-university.edu.my/ for university information."
+    },
+    "RU005": {
+      "question": "நான் எப்படி ரஃபிள்ஸ் பல்கலைக்கழகத்தை தொடர்பு கொள்ள முடியும்?",
+      "answer": "பல்கலைக்கழகத்தின் அதிகாரப்பூர்வ இணையதளத்தில் சமீபத்திய தொடர்பு விவரங்களை நீங்கள் காணலாம்.",
+      "source_question": "How can I contact Raffles University?",
+      "source_answer": "You can find the latest contact details on the university's official website."
+    },
+    "RU006": {
+      "question": "பல்கலைக்கழகத்தின் வேலை நேரம் என்ன?",
+      "answer": "பணி நேரங்கள் துறை வாரியாக மாறுபடலாம். உறுதிப்படுத்த பல்கலைக்கழகத்துடன் தொடர்பு கொள்ளவும்.",
+      "source_question": "What are the university operating hours?",
+      "source_answer": "Operating hours may differ by department. Please contact the university to confirm."
+    },
+    "RU007": {
+      "question": "நான் வளாகத்தை பார்வையிட முடியுமா?",
+      "answer": "நீங்கள் கல்லூரி வருகைகள் பற்றி விசாரிக்க பல்கலைக்கழக தொடர்பு கொள்ளலாம்.",
+      "source_question": "Can I visit the campus?",
+      "source_answer": "You can contact the university to enquire about campus visits."
+    },
+    "RU008": {
+      "question": "ரஃபிள்ஸ் பல்கலைக்கழகம் உயர்கல்வி திட்டங்களை வழங்குகிறதா?",
+      "answer": "ஆம், பல்கலைக்கழகம் உயர்கல்வி திட்டங்களை வழங்குகிறது. தயவுசெய்து அதிகாரப்பூர்வ திட்ட பட்டியல்களைப் பார்க்கவும்.",
+      "source_question": "Does Raffles University offer higher education programmes?",
+      "source_answer": "Yes, the university offers higher education programmes. Please check the official programme listings."
+    },
+    "RU009": {
+      "question": "பல்கலைக்கழகத்தைப் பற்றிய தகவல்களை நான் எப்படிப் பெற முடியும்?",
+      "answer": "நீங்கள் அதிகாரப்பூர்வ வலைத்தளத்தை ஆராயலாம் அல்லது சேர்க்கை குழுவை தொடர்பு கொள்ளலாம்.",
+      "source_question": "How can I get information about the university?",
+      "source_answer": "You can explore the official website or contact the admissions team."
+    },
+    "RU010": {
+      "question": "பெற்றோர்கள் பல்கலைக்கழகத்தை தொடர்பு கொள்ள முடியுமா?",
+      "answer": "ஆம். மாணவர்களின் தனியுரிமை விதிமுறைகளுக்கு உட்பட்டு, பொதுவான தகவல்களை பெற பெற்றோர்கள் பல்கலைக்கழகத்தை தொடர்பு கொள்ளலாம்.",
+      "source_question": "Can parents contact the university?",
+      "source_answer": "Yes. Parents can contact the university for general information, subject to student privacy rules."
+    },
+    "RU011": {
+      "question": "நான் எப்படி ரஃப்ல்ஸ் பல்கலைக்கழகத்திற்கு விண்ணப்பிக்க முடியும்?",
+      "answer": "விண்ணப்ப செயல்முறை மற்றும் தேவையான ஆவணங்களை சரிபார்க்க பல்கலைக்கழகத்தின் அதிகாரப்பூர்வ சேர்க்கை பக்கத்தைப் பார்வையிடவும்.",
+      "source_question": "How do I apply to Raffles University?",
+      "source_answer": "Visit the university's official admissions page to check the application process and required documents."
+    },
+    "RU012": {
+      "question": "நான் ஆன்லைனில் விண்ணப்பிக்கலாமா?",
+      "answer": "விண்ணப்ப முறைகள் குறித்து அதிகாரப்பூர்வ சேர்க்கை பக்கத்தில் பார்க்கவும்.",
+      "source_question": "Can I apply online?",
+      "source_answer": "Please check the official admissions page for available application methods."
+    },
+    "RU013": {
+      "question": "நுழைவுத் தேவைகள் என்ன?",
+      "answer": "நுழைவுத் தேவைகள் நீங்கள் தேர்ந்தெடுத்த திட்டம் மற்றும் தகுதி ஆகியவற்றின் அடிப்படையில் அமைந்துள்ளன.",
+      "source_question": "What are the entry requirements?",
+      "source_answer": "Entry requirements depend on your chosen programme and qualifications."
+    },
+    "RU014": {
+      "question": "அடுத்த நுகர்வு எப்போது?",
+      "answer": "தயவுசெய்து சமீபத்திய நுழைவு தேதிகளை பதிவு செய்பவர்களுடன் தொடர்பு கொள்ளவும்.",
+      "source_question": "When is the next intake?",
+      "source_answer": "Please contact admissions for the latest intake dates."
+    },
+    "RU015": {
+      "question": "அனுமதிக்கு என்ன ஆவணங்கள் தேவை?",
+      "answer": "பொதுவான ஆவணங்களில் அடையாளம் மற்றும் கல்விப் பதிவுகள் அடங்கும். முழு பட்டியலையும் சேர்க்கைகளுடன் உறுதிப்படுத்தவும்.",
+      "source_question": "What documents are needed for admission?",
+      "source_answer": "Common documents include identification and academic transcripts. Confirm the full list with admissions."
+    },
+    "RU016": {
+      "question": "சர்வதேச மாணவர்கள் விண்ணப்பிக்க முடியுமா?",
+      "answer": "சர்வதேச விண்ணப்பதாரர்கள் கிடைக்கக்கூடிய திட்டங்கள் மற்றும் நுழைவுத் தேவைகளைப் பற்றி விசாரிக்கலாம்.",
+      "source_question": "Can international students apply?",
+      "source_answer": "International applicants can enquire about available programmes and admission requirements."
+    },
+    "RU017": {
+      "question": "விண்ணப்பத்திற்கு எவ்வளவு நேரம் ஆகும்?",
+      "answer": "செயலாக்க நேரங்கள் விண்ணப்பம் மற்றும் ஆவண சரிபார்ப்புக்கு ஏற்படும்.",
+      "source_question": "How long does an application take?",
+      "source_answer": "Processing times depend on the application and document verification."
+    },
+    "RU018": {
+      "question": "எனது விண்ணப்ப நிலையை நான் எவ்வாறு சரிபார்க்க முடியும்?",
+      "answer": "அதிகாரப்பூர்வ தகவல்தொடர்பு சேனல்கள் மூலம் சேர்க்கை குழுவை தொடர்பு கொள்ளவும்.",
+      "source_question": "How can I check my application status?",
+      "source_answer": "Contact the admissions team through the official communication channels."
+    },
+    "RU019": {
+      "question": "நான் தேர்ந்தெடுத்த நிகழ்ச்சி நிரலை மாற்றலாமா?",
+      "answer": "உங்கள் தற்போதைய விண்ணப்ப கட்டத்தில் ஒரு திட்ட மாற்றம் சாத்தியமா என்பதை தயவுசெய்து சேர்க்கை மாணவர்களிடம் கேளுங்கள்.",
+      "source_question": "Can I change my chosen programme?",
+      "source_answer": "Please ask admissions whether a programme change is possible at your current application stage."
+    },
+    "RU020": {
+      "question": "அனுமதி பற்றி நான் யாரை தொடர்பு கொள்ள வேண்டும்?",
+      "answer": "சேர்க்கை குழு உங்களுக்கு விண்ணப்பங்கள், திட்டத் தகுதி மற்றும் சேர்க்கைத் தகவல் ஆகியவற்றில் உதவ முடியும்.",
+      "source_question": "Who should I contact about admission?",
+      "source_answer": "The admissions team can assist you with applications, programme eligibility, and intake information."
+    },
+    "RU021": {
+      "question": "என்ன படிப்புகள் கிடைக்கின்றன?",
+      "answer": "நீங்கள் ரஃப்ளஸ் பல்கலைக்கழகத்தின் அதிகாரப்பூர்வ இணையதளத்தில் சமீபத்திய திட்டங்களை ஆராயலாம்.",
+      "source_question": "What courses are available?",
+      "source_answer": "You can explore the latest programmes on the official Raffles University website."
+    },
+    "RU022": {
+      "question": "பல்கலைக்கழகம் இளங்கலை பட்டங்களை வழங்குகிறதா?",
+      "answer": "தயவுசெய்து தற்போதைய இளங்கலை பட்டியல் பட்டியல்களை சரிபார்க்கவும்.",
+      "source_question": "Does the university offer undergraduate degrees?",
+      "source_answer": "Please check the current undergraduate programme listings."
+    },
+    "RU023": {
+      "question": "பல்கலைக்கழகம் முதுகலை பட்டங்களை வழங்குகிறதா?",
+      "answer": "தயவுசெய்து தற்போதைய முதுகலைப் படிப்பு பட்டியல்களைப் பார்க்கவும்.",
+      "source_question": "Does the university offer postgraduate degrees?",
+      "source_answer": "Please review the current postgraduate programme listings."
+    },
+    "RU024": {
+      "question": "டிப்ளோமா திட்டங்கள் கிடைக்கின்றனவா?",
+      "answer": "தயவுசெய்து பல்கலைக்கழகத்தின் தற்போதைய திட்ட பட்டியலைப் பார்க்கவும்.",
+      "source_question": "Are diploma programmes available?",
+      "source_answer": "Please refer to the university's current programme catalogue."
+    },
+    "RU025": {
+      "question": "இந்த பல்கலைக்கழகம் வணிகத் திட்டங்களை வழங்குகிறதா?",
+      "answer": "வணிகம் தொடர்பான தற்போது கிடைக்கும் படிப்புகளுக்கான அதிகாரப்பூர்வ நிகழ்ச்சி நிரல் பட்டியலைச் சரிபார்க்கவும்.",
+      "source_question": "Does the university offer business programmes?",
+      "source_answer": "Check the official programme catalogue for currently available business-related courses."
+    },
+    "RU026": {
+      "question": "பல்கலைக்கழகம் வடிவமைப்பு திட்டங்களை வழங்குகிறதா?",
+      "answer": "தயவுசெய்து தற்போதைய வடிவமைப்பு தொடர்பான திட்டங்களின் பட்டியலைப் பார்க்கவும்.",
+      "source_question": "Does the university offer design programmes?",
+      "source_answer": "Please review the current design-related programme listings."
+    },
+    "RU027": {
+      "question": "கணினி அறிவியல் திட்டங்கள் கிடைக்கின்றனவா?",
+      "answer": "கணினி தொடர்பான தற்போதைய திட்ட பட்டியல்கள் மற்றும் நுழைவுத் தேவைகளை சரிபார்க்கவும்.",
+      "source_question": "Are computer science programmes available?",
+      "source_answer": "Please check the current computing-related programme listings and entry requirements."
+    },
+    "RU028": {
+      "question": "ஒரு பட்டப்படிப்பு எவ்வளவு காலம் எடுக்கும்?",
+      "answer": "திட்டத்தின் நீளம் தகுதி, படிப்பு முறை மற்றும் பாடத்திட்டத்தின் அடிப்படையில் அமைந்துள்ளது.",
+      "source_question": "How long does a degree programme take?",
+      "source_answer": "Programme duration depends on the qualification, study mode, and curriculum."
+    },
+    "RU029": {
+      "question": "நான் பகுதி நேர படிப்பு செய்யலாமா?",
+      "answer": "தயவுசெய்து எந்த திட்டங்கள் பகுதிநேர படிப்பை ஆதரிக்கின்றன என்று சேர்க்கை மாணவர்களிடம் கேளுங்கள்.",
+      "source_question": "Can I study part-time?",
+      "source_answer": "Please ask admissions which programmes support part-time study."
+    },
+    "RU030": {
+      "question": "பொருத்தமான திட்டத்தை நான் எவ்வாறு தேர்வு செய்வது?",
+      "answer": "உங்கள் ஆர்வங்கள், தகுதிகள், தொழில் குறிக்கோள்கள் மற்றும் திட்ட பாடத்திட்டத்தை கவனியுங்கள்.",
+      "source_question": "How do I choose a suitable programme?",
+      "source_answer": "Consider your interests, qualifications, career goals, and the programme curriculum."
+    },
+    "RU031": {
+      "question": "கல்விக் கட்டணம் எவ்வளவு?",
+      "answer": "கல்விக் கட்டணம் திட்டங்கள் மற்றும் நுழைவுகளுக்கு ஏற்ப மாறுபடும். தயவுசெய்து சமீபத்திய கட்டண அட்டவணையை கோருங்கள்.",
+      "source_question": "How much are the tuition fees?",
+      "source_answer": "Tuition fees vary by programme and intake. Please request the latest fee schedule."
+    },
+    "RU032": {
+      "question": "எனது கல்விக் கட்டணத்தை நான் எங்கே சரிபார்க்க முடியும்?",
+      "answer": "தயவுசெய்து உங்கள் அதிகாரப்பூர்வ கட்டண அறிக்கையை பார்க்கவும் அல்லது நிதித் துறையைத் தொடர்பு கொள்ளவும்.",
+      "source_question": "Where can I check my tuition fees?",
+      "source_answer": "Please refer to your official fee statement or contact the finance department."
+    },
+    "RU033": {
+      "question": "எனது கல்விக் கட்டணத்தை நான் எப்படி செலுத்த முடியும்?",
+      "answer": "தயவுசெய்து உங்கள் அதிகாரப்பூர்வ கட்டண வழிமுறைகளில் பட்டியலிடப்பட்டுள்ள ஒப்புதல் பெற்ற கட்டண முறைகளைப் பின்பற்றவும்.",
+      "source_question": "How can I pay my tuition fees?",
+      "source_answer": "Please follow the approved payment methods listed in your official fee instructions."
+    },
+    "RU034": {
+      "question": "நான் படிப்புக் கட்டணத்தை தவணைகளாக செலுத்தலாமா?",
+      "answer": "தயவுசெய்து நிதித் துறையை அணுகவும்.",
+      "source_question": "Can I pay tuition fees in instalments?",
+      "source_answer": "Please contact the finance department about available payment arrangements."
+    },
+    "RU035": {
+      "question": "பல்கலைக்கழகம் உதவித்தொகை வழங்குகிறதா?",
+      "answer": "நீங்கள் தற்போது கிடைக்கும் உதவித்தொகைகள் மற்றும் அவற்றின் தகுதித் தேவைகளைப் பற்றி விசாரிக்கலாம்.",
+      "source_question": "Does the university offer scholarships?",
+      "source_answer": "You can enquire about currently available scholarships and their eligibility requirements."
+    },
+    "RU036": {
+      "question": "உதவித்தொகைக்கு நான் எவ்வாறு விண்ணப்பிப்பது?",
+      "answer": "பல்கலைக்கழகத்தில் உதவித்தொகை விண்ணப்பத் தேவைகள் மற்றும் காலக்கெடுகளை சரிபார்க்கவும்.",
+      "source_question": "How do I apply for a scholarship?",
+      "source_answer": "Check the scholarship application requirements and deadlines with the university."
+    },
+    "RU037": {
+      "question": "வெளிநாட்டு மாணவர்களுக்கு உதவித்தொகை கிடைக்குமா?",
+      "answer": "சர்வதேச விண்ணப்பதாரர்களுக்கான உதவித்தொகைக்கான தகுதி குறித்து தயவுசெய்து விண்ணப்பிக்கவும்.",
+      "source_question": "Are there scholarships for international students?",
+      "source_answer": "Please ask admissions about scholarship eligibility for international applicants."
+    },
+    "RU038": {
+      "question": "நான் என் கட்டணங்களை தாமதமாக செலுத்தினால் என்ன நடக்கும்?",
+      "answer": "தாமதமான கட்டண நடைமுறைகள் பல்கலைக்கழகக் கொள்கையைப் பொறுத்தது.",
+      "source_question": "What happens if I pay my fees late?",
+      "source_answer": "Late-payment procedures depend on university policy. Contact finance for guidance."
+    },
+    "RU039": {
+      "question": "நான் எப்படி ஒரு கட்டண ரசீது பெறுவது?",
+      "answer": "நிதித் துறையைத் தொடர்பு கொள்ளவும் அல்லது அங்கீகரிக்கப்பட்ட மாணவர் கட்டண முறையை சரிபார்க்கவும்.",
+      "source_question": "How do I get a payment receipt?",
+      "source_answer": "Contact the finance department or check the approved student payment system."
+    },
+    "RU040": {
+      "question": "நான் கல்விக் கட்டணம் திரும்பக் கோரலாமா?",
+      "answer": "பணத்தைத் திருப்பிச் செலுத்த தகுதி பல்கலைக்கழகத்தின் அதிகாரப்பூர்வ பணத்தைத் திருப்பிச் செலுத்தும் கொள்கையைப் பொறுத்தது.",
+      "source_question": "Can I request a tuition fee refund?",
+      "source_answer": "Refund eligibility depends on the university's official refund policy."
+    },
+    "RU041": {
+      "question": "நான் எப்படி என் வகுப்பு அட்டவணையை சரிபார்க்க முடியும்?",
+      "answer": "உங்கள் நிகழ்ச்சி நிரல் அல்லது கல்வித் துறையின் அதிகாரப்பூர்வ காலக்கெடுவைப் பார்க்கவும்.",
+      "source_question": "How do I check my class timetable?",
+      "source_answer": "Check the official timetable provided by your programme or academic department."
+    },
+    "RU042": {
+      "question": "பாடங்களுக்கு நான் எவ்வாறு பதிவு செய்கிறேன்?",
+      "answer": "உங்கள் கல்வித் துறையால் வழங்கப்பட்ட பாடப் பதிவு வழிமுறைகளைப் பின்பற்றவும்.",
+      "source_question": "How do I register for subjects?",
+      "source_answer": "Follow the subject registration instructions issued by your academic department."
+    },
+    "RU043": {
+      "question": "ஒரு செமஸ்டர் என்றால் என்ன?",
+      "answer": "ஒரு செமஸ்டர் என்பது மாணவர்கள் வகுப்புகளில் கலந்து கொள்ளும் மற்றும் மதிப்பீடுகளை முடிக்கும் ஒரு கல்விக் காலமாகும்.",
+      "source_question": "What is a semester?",
+      "source_answer": "A semester is an academic study period during which students attend classes and complete assessments."
+    },
+    "RU044": {
+      "question": "நான் எத்தனை பாடங்களை எடுக்க முடியும்?",
+      "answer": "அனுமதிக்கப்பட்ட படிப்பு சுமை உங்கள் திட்டத்திற்கும் கல்வி விதிமுறைகளுக்கும் பொறுத்தது.",
+      "source_question": "How many subjects can I take?",
+      "source_answer": "The permitted study load depends on your programme and academic regulations."
+    },
+    "RU045": {
+      "question": "நான் எப்படி என் விரிவுரையாளரை தொடர்பு கொள்ள முடியும்?",
+      "answer": "பல்கலைக்கழகத்தின் அதிகாரப்பூர்வ தகவல்தொடர்பு சேனல்கள் அல்லது உங்கள் பாடத்திட்டத்தில் வழங்கப்பட்ட தொடர்பு விவரங்களைப் பயன்படுத்தவும்.",
+      "source_question": "How do I contact my lecturer?",
+      "source_answer": "Use the official university communication channels or the contact details provided in your course."
+    },
+    "RU046": {
+      "question": "நான் ஒரு வகுப்பை தவறவிட்டால் நான் என்ன செய்ய வேண்டும்?",
+      "answer": "உங்கள் விரிவுரையாளரிடம் தெரிவிக்கவும், தவறவிட்ட கற்றல் பொருட்கள் குறித்து ஆய்வு செய்யவும்.",
+      "source_question": "What should I do if I miss a class?",
+      "source_answer": "Inform your lecturer and review the missed learning materials."
+    },
+    "RU047": {
+      "question": "நான் என் வகுப்பு அட்டவணையை மாற்ற முடியுமா?",
+      "answer": "தயவுசெய்து உங்கள் கல்வித் துறையை தொடர்புகொள்ளவும்.",
+      "source_question": "Can I change my class schedule?",
+      "source_answer": "Please contact your academic department about timetable changes."
+    },
+    "RU048": {
+      "question": "நான் எப்படி எனது வருகைகளை சரிபார்க்க முடியும்?",
+      "answer": "உங்கள் விரிவுரையாளர் அல்லது கல்வித் துறை வழங்கிய கலந்துரையாடல் முறையைப் பயன்படுத்தவும்.",
+      "source_question": "How do I check my attendance?",
+      "source_answer": "Use the attendance method provided by your lecturer or academic department."
+    },
+    "RU049": {
+      "question": "எனது வருகை குறைவாக இருந்தால் என்ன நடக்கும்?",
+      "answer": "கல்வித் தேவைகளும் அதன் விளைவுகளும் பல்கலைக்கழகக் கொள்கையின் அடிப்படையில் அமைந்துள்ளன.",
+      "source_question": "What happens if my attendance is low?",
+      "source_answer": "Attendance requirements and consequences depend on university policy."
+    },
+    "RU050": {
+      "question": "நான் எப்படி கல்வி ஆலோசனை கேட்க முடியும்?",
+      "answer": "உங்கள் நிகழ்ச்சி நிரல் ஒருங்கிணைப்பாளர் அல்லது கல்வி ஆலோசகரை தொடர்பு கொள்ளவும்.",
+      "source_question": "How do I request academic advice?",
+      "source_answer": "Contact your programme coordinator or academic advisor."
+    },
+    "RU051": {
+      "question": "சோதனைகள் எப்போது?",
+      "answer": "அதிகாரப்பூர்வ கல்வி அட்டவணையின் மூலம் தேர்வு தேதிகள் வழங்கப்படுகின்றன.",
+      "source_question": "When are the examinations?",
+      "source_answer": "Examination dates are provided through the official academic timetable."
+    },
+    "RU052": {
+      "question": "என் தேர்வு அட்டவணையை நான் எங்கே சரிபார்க்க முடியும்?",
+      "answer": "தயவுசெய்து உங்கள் கல்வித் துறையால் வெளியிடப்பட்ட அதிகாரப்பூர்வ தேர்வு அட்டவணையைப் பார்க்கவும்.",
+      "source_question": "Where can I check my exam timetable?",
+      "source_answer": "Please refer to the official exam schedule published by your academic department."
+    },
+    "RU053": {
+      "question": "நான் ஒரு பரிசோதனைக்கு என்ன கொண்டு வர வேண்டும்?",
+      "answer": "பரிசோதனை வழிமுறைகளைப் பின்பற்றுங்கள் மற்றும் தேவையான அடையாளம் மற்றும் அனுமதிக்கப்பட்ட பொருட்களை கொண்டு வாருங்கள்.",
+      "source_question": "What should I bring to an examination?",
+      "source_answer": "Follow the examination instructions and bring any required identification and permitted materials."
+    },
+    "RU054": {
+      "question": "நான் ஒரு பரீட்சை தவறினால் என்ன நடக்கும்?",
+      "answer": "உடனடியாக உங்கள் கல்வித் துறையைத் தொடர்புகொண்டு, சூழ்நிலைகளை விளக்குங்கள்.",
+      "source_question": "What happens if I miss an exam?",
+      "source_answer": "Contact your academic department immediately and explain the circumstances."
+    },
+    "RU055": {
+      "question": "நான் மீண்டும் ஒரு தோல்வியுற்ற தேர்வு செய்ய முடியுமா?",
+      "answer": "மறுபதிவு தகுதி மற்றும் நடைமுறைகள் கல்வி விதிமுறைகளை பொறுத்தது.",
+      "source_question": "Can I retake a failed examination?",
+      "source_answer": "Resit eligibility and procedures depend on the academic regulations."
+    },
+    "RU056": {
+      "question": "எனது பரிசோதனை முடிவுகளை நான் எவ்வாறு சரிபார்க்கிறேன்?",
+      "answer": "பல்கலைக்கழகத்தால் அறிவிக்கப்பட்ட அதிகாரப்பூர்வ முடிவு வெளியீட்டு முறையைப் பயன்படுத்தவும்.",
+      "source_question": "How do I check my examination results?",
+      "source_answer": "Use the official results publication method communicated by the university."
+    },
+    "RU057": {
+      "question": "எனது தேர்வு முடிவுகளை நான் மேல்முறையீடு செய்யலாமா?",
+      "answer": "அதிகாரப்பூர்வ முடிவுகள் மீதான முறையீட்டு நடைமுறை பற்றி கல்வித் துறையிடம் கேளுங்கள்.",
+      "source_question": "Can I appeal my examination results?",
+      "source_answer": "Please ask the academic department about the official results appeal procedure."
+    },
+    "RU058": {
+      "question": "ஒரு தேர்ச்சி மதிப்பெண் என்ன?",
+      "answer": "தகுதி பெறுவதற்கான தேவைகள் திட்டங்கள் மற்றும் மதிப்பீட்டு விதிமுறைகளை பொறுத்தது.",
+      "source_question": "What is a passing grade?",
+      "source_answer": "Passing requirements depend on the programme and assessment regulations."
+    },
+    "RU059": {
+      "question": "என் இறுதி மதிப்பெண் எவ்வாறு கணக்கிடப்படுகிறது?",
+      "answer": "உங்கள் இறுதி மதிப்பெண் உங்கள் பாடத்திட்டத்தின் மதிப்பீட்டு விவரங்களின்படி கணக்கிடப்படுகிறது.",
+      "source_question": "How is my final grade calculated?",
+      "source_answer": "Your final grade is calculated according to the assessment breakdown in your course outline."
+    },
+    "RU060": {
+      "question": "நான் ஒரு பரீட்சையில் நோய்வாய்ப்பட்டால்?",
+      "answer": "உங்கள் கல்வித் துறையை உடனடியாக அறிவித்து, தேவையான ஆதார ஆவணங்கள் குறித்து விசாரிக்கவும்.",
+      "source_question": "What if I am sick during an exam?",
+      "source_answer": "Notify your academic department promptly and ask about the required supporting documents."
+    },
+    "RU061": {
+      "question": "எனது மாணவர் அடையாள அட்டையை நான் எப்படி பெறுவது?",
+      "answer": "மாணவர் அடையாள அட்டை விண்ணப்பம் அல்லது சேகரிப்பு செயல்முறையை உறுதிப்படுத்த மாணவர் சேவைகளை தொடர்பு கொள்ளவும்.",
+      "source_question": "How do I get my student ID card?",
+      "source_answer": "Contact student services to confirm the student ID application or collection process."
+    },
+    "RU062": {
+      "question": "எனது மாணவர் அடையாள அட்டையை இழந்துவிட்டால் நான் என்ன செய்ய வேண்டும்?",
+      "answer": "இழப்பை மாணவர் சேவைகளுக்கு தெரிவிக்கவும், மாற்று நடைமுறைகள் பற்றி விசாரிக்கவும்.",
+      "source_question": "What should I do if I lose my student ID?",
+      "source_answer": "Report the loss to student services and ask about replacement procedures."
+    },
+    "RU063": {
+      "question": "நான் எப்படி மாணவர் உறுதிப்படுத்தல் கடிதம் கோர வேண்டும்?",
+      "answer": "சம்பந்தப்பட்ட மாணவர் நிர்வாக அலுவலகத்தை தொடர்பு கொள்ளவும்.",
+      "source_question": "How do I request a student confirmation letter?",
+      "source_answer": "Contact the relevant student administration office."
+    },
+    "RU064": {
+      "question": "எனது தனிப்பட்ட தகவல்களை எவ்வாறு புதுப்பிப்பது?",
+      "answer": "அதிகாரப்பூர்வ மாணவர் பதிவு புதுப்பிப்பு நடைமுறையை பின்பற்றவும்.",
+      "source_question": "How do I update my personal information?",
+      "source_answer": "Follow the official student record update procedure."
+    },
+    "RU065": {
+      "question": "மாணவர் ஆதரவை நான் எங்கே பெற முடியும்?",
+      "answer": "மாணவர் சேவைகள் உங்களை பொருத்தமான ஆதரவுத் துறைக்கு வழிநடத்தலாம்.",
+      "source_question": "Where can I get student support?",
+      "source_answer": "Student services can guide you to the appropriate support department."
+    },
+    "RU066": {
+      "question": "நான் எப்படி ஒரு அதிகாரப்பூர்வ பதிப்பை கோருவது?",
+      "answer": "தயவுசெய்து பதிவாளர் அல்லது தொடர்புடைய கல்வி நிர்வாகத் துறையைத் தொடர்புகொள்ளவும்.",
+      "source_question": "How do I request an official transcript?",
+      "source_answer": "Please contact the registrar or relevant academic administration department."
+    },
+    "RU067": {
+      "question": "நான் எப்படி விடுமுறைக்கு விண்ணப்பிக்க முடியும்?",
+      "answer": "விண்ணப்ப நடைமுறையை சரிபார்க்க உங்கள் திட்ட ஒருங்கிணைப்பாளரைத் தொடர்பு கொள்ளவும்.",
+      "source_question": "How do I apply for a leave of absence?",
+      "source_answer": "Contact your programme coordinator to check the application procedure."
+    },
+    "RU068": {
+      "question": "நான் என் நிகழ்ச்சி நிரலில் இருந்து விலகிச் செல்லலாமா?",
+      "answer": "அதிகாரப்பூர்வ விலகல் செயல்முறை பற்றி கல்வி நிர்வாக குழுவுடன் தயவுசெய்து பேசுங்கள்.",
+      "source_question": "Can I withdraw from my programme?",
+      "source_answer": "Please speak with the academic administration team about the official withdrawal process."
+    },
+    "RU069": {
+      "question": "எப்படி நான் கருத்துக்களை சமர்ப்பிக்க முடியும்?",
+      "answer": "அதிகாரப்பூர்வ பல்கலைக்கழக பின்னூட்டங்கள் அல்லது மாணவர் ஆதரவு சேனல்களைப் பயன்படுத்தவும்.",
+      "source_question": "How can I submit feedback?",
+      "source_answer": "Use the official university feedback or student support channels."
+    },
+    "RU070": {
+      "question": "நான் எப்படி ஒரு மாணவர் புகார்?",
+      "answer": "முறையான புகார் நடைமுறை பற்றி விசாரிக்க மாணவர் சேவைகளை தொடர்பு கொள்ளவும்.",
+      "source_question": "How do I make a student complaint?",
+      "source_answer": "Contact student services to ask about the formal complaint procedure."
+    },
+    "RU071": {
+      "question": "பல்கலைக்கழகத்தில் நூலகம் இருக்கிறதா?",
+      "answer": "தயவுசெய்து நூலக சேவைகளுக்கான தற்போதைய வளாக வசதிகளின் தகவலை சரிபார்க்கவும்.",
+      "source_question": "Does the university have a library?",
+      "source_answer": "Please check the current campus facilities information for library services."
+    },
+    "RU072": {
+      "question": "நூலக வளங்களை நான் எப்படி அணுக முடியும்?",
+      "answer": "அணுகல் வழிமுறைகள் மற்றும் கிடைக்கக்கூடிய வளங்கள் தொடர்பாக நூலக சேவைகளை தொடர்பு கொள்ளவும்.",
+      "source_question": "How can I access library resources?",
+      "source_answer": "Contact library services for access instructions and available resources."
+    },
+    "RU073": {
+      "question": "வளாகத்தில் Wi-Fi கிடைக்கிறதா?",
+      "answer": "தற்போதைய Wi-Fi கிடைக்கும் மற்றும் அணுகல் வழிமுறைகளைப் பெற தயவுசெய்து வளாக IT ஆதரவைத் தொடர்பு கொள்ளவும்.",
+      "source_question": "Is Wi-Fi available on campus?",
+      "source_answer": "Please contact campus IT support for current Wi-Fi availability and access instructions."
+    },
+    "RU074": {
+      "question": "கணினி ஆய்வகங்கள் கிடைக்கின்றனவா?",
+      "answer": "கணினி ஆய்வகம் கிடைக்குமா என்று உங்கள் திட்டம் அல்லது வளாக நிர்வாகத்துடன் சரிபார்க்கவும்.",
+      "source_question": "Are computer labs available?",
+      "source_answer": "Check with your programme or campus administration for computer lab availability."
+    },
+    "RU075": {
+      "question": "பார்க்கிங் கிடைக்குமா?",
+      "answer": "தயவுசெய்து தற்போதைய வளாகத்தில் பார்க்கிங் ஏற்பாடுகள் பற்றி விசாரிக்கவும்.",
+      "source_question": "Is parking available?",
+      "source_answer": "Please enquire about current campus parking arrangements."
+    },
+    "RU076": {
+      "question": "அங்கே ஒரு சாப்பாட்டு விடுதி இருக்கிறதா?",
+      "answer": "தயவுசெய்து தற்போதைய வளாக உணவு மற்றும் உணவக வசதிகளை சரிபார்க்கவும்.",
+      "source_question": "Is there a cafeteria?",
+      "source_answer": "Please check the current campus food and dining facilities."
+    },
+    "RU077": {
+      "question": "ஆய்வு அறைகள் கிடைக்கின்றனவா?",
+      "answer": "மாணவர் சேவையை அணுகக்கூடிய படிப்பு இடங்கள் மற்றும் முன்பதிவு நடைமுறைகள் குறித்து விசாரிக்கவும்.",
+      "source_question": "Are study rooms available?",
+      "source_answer": "Ask student services about available study spaces and booking procedures."
+    },
+    "RU078": {
+      "question": "பல்கலைக்கழகம் தங்குமிடத்தை வழங்குகிறதா?",
+      "answer": "விடுதி உதவி பற்றி விசாரிக்க மாணவர் சேவைகளை தொடர்பு கொள்ளவும்.",
+      "source_question": "Does the university provide accommodation?",
+      "source_answer": "Please contact student services to enquire about accommodation assistance."
+    },
+    "RU079": {
+      "question": "பொழுதுபோக்கு வசதிகள் உள்ளனவா?",
+      "answer": "பல்கலைக்கழகத்தின் தற்போதைய வளாக வசதிகளை சரிபார்க்கவும்.",
+      "source_question": "Are there recreational facilities?",
+      "source_answer": "Check the university's current campus facilities information."
+    },
+    "RU080": {
+      "question": "நான் எப்படி வசதி சிக்கல் புகாரளிக்க முடியும்?",
+      "answer": "வளாக நிர்வாகம் அல்லது தொடர்புடைய வசதிகளின் ஆதரவு குழுவிற்கு இந்த பிரச்சினையை தெரிவிக்கவும்.",
+      "source_question": "How can I report a facility problem?",
+      "source_answer": "Report the issue to campus administration or the relevant facilities support team."
+    },
+    "RU081": {
+      "question": "நான் எப்படி மாணவர் போர்டல் அணுக முடியும்?",
+      "answer": "பல்கலைக்கழகத்தால் வழங்கப்பட்ட அதிகாரப்பூர்வ மாணவர் இணையதள இணைப்பைப் பயன்படுத்தவும்.",
+      "source_question": "How do I access the student portal?",
+      "source_answer": "Use the official student portal link provided by the university."
+    },
+    "RU082": {
+      "question": "நான் என் மாணவர் போர்டல் கடவுச்சொல்லை மறந்துவிட்டேன். நான் என்ன செய்ய வேண்டும்?",
+      "answer": "அதிகாரப்பூர்வ கடவுச்சொல் மீட்பு முறையைப் பயன்படுத்தவும் அல்லது தகவல் தொழில்நுட்ப ஆதரவைத் தொடர்பு கொள்ளவும்.",
+      "source_question": "I forgot my student portal password. What should I do?",
+      "source_answer": "Use the official password recovery method or contact IT support."
+    },
+    "RU083": {
+      "question": "நான் எப்படி என் பல்கலைக்கழக மின்னஞ்சல் அணுக முடியும்?",
+      "answer": "பல்கலைக்கழக தகவல் தொழில்நுட்ப நிறுவனத்தால் வழங்கப்பட்ட அதிகாரப்பூர்வ மின்னஞ்சல் அமைவு வழிமுறைகளைப் பின்பற்றவும்.",
+      "source_question": "How do I access my university email?",
+      "source_answer": "Follow the official email setup instructions provided by university IT."
+    },
+    "RU084": {
+      "question": "என் பல்கலைக்கழக மின்னஞ்சல் வேலை செய்யவில்லை. நான் என்ன செய்ய வேண்டும்?",
+      "answer": "உங்கள் இணைய இணைப்பு மற்றும் கணக்கு சான்றிதழ்களை சரிபார்க்கவும், பின்னர் தகவல் தொழில்நுட்ப ஆதரவை தொடர்பு கொள்ளவும்.",
+      "source_question": "My university email is not working. What should I do?",
+      "source_answer": "Check your internet connection and account credentials, then contact IT support."
+    },
+    "RU085": {
+      "question": "நான் வளாகத்தில் Wi-Fi இணைக்க எப்படி?",
+      "answer": "அங்கீகரிக்கப்பட்ட Wi-Fi நெட்வொர்க் மற்றும் உள்நுழைவு வழிமுறைகளுக்கான IT ஆதரவைக் கேளுங்கள்.",
+      "source_question": "How do I connect to campus Wi-Fi?",
+      "source_answer": "Ask IT support for the approved Wi-Fi network and login instructions."
+    },
+    "RU086": {
+      "question": "நான் கற்றல் தளத்திற்கு உள்நுழைய முடியாது. நான் என்ன செய்ய வேண்டும்?",
+      "answer": "உள்நுழைவு வழிமுறைகளை சரிபார்த்து, சிக்கல் தொடர்ந்தால் தகவல் தொழில்நுட்ப ஆதரவைத் தொடர்பு கொள்ளவும்.",
+      "source_question": "I cannot log in to the learning platform. What should I do?",
+      "source_answer": "Check the official login instructions and contact IT support if the issue continues."
+    },
+    "RU087": {
+      "question": "நான் என் பல்கலைக்கழக கடவுச்சொல்லை மாற்ற முடியுமா?",
+      "answer": "அங்கீகரிக்கப்பட்ட கணக்கு மேலாண்மை அல்லது கடவுச்சொல் மீட்டமை செயல்முறையைப் பயன்படுத்தவும்.",
+      "source_question": "Can I change my university password?",
+      "source_answer": "Use the approved account management or password reset procedure."
+    },
+    "RU088": {
+      "question": "நான் எப்படி ஒரு தொழில்நுட்ப சிக்கலை தெரிவிப்பது?",
+      "answer": "தகவல் தொழில்நுட்ப ஆதரவைத் தொடர்புகொண்டு, சிக்கல் மற்றும் ஏதேனும் பிழை செய்திகளை விவரிக்கவும்.",
+      "source_question": "How do I report a technical issue?",
+      "source_answer": "Contact IT support and describe the problem and any error messages."
+    },
+    "RU089": {
+      "question": "எனது மாணவர் கணக்கு பூட்டப்பட்டால் நான் என்ன செய்ய வேண்டும்?",
+      "answer": "தகவல் தொழில்நுட்ப ஆதரவைத் தொடர்பு கொள்ளவும் அல்லது அதிகாரப்பூர்வ கணக்கு மீட்பு செயல்முறையைப் பின்பற்றவும்.",
+      "source_question": "What should I do if my student account is locked?",
+      "source_answer": "Contact IT support or follow the official account recovery process."
+    },
+    "RU090": {
+      "question": "பல்கலைக்கழகம் லேப்டாப் பிரச்சினைகளுக்கு உதவ முடியுமா?",
+      "answer": "தயவுசெய்து தகவல் தொழில்நுட்ப ஆதரவுடன் கிடைக்கும் தொழில்நுட்ப உதவிகளின் அளவைப் பற்றி விசாரிக்கவும்.",
+      "source_question": "Can the university help with laptop problems?",
+      "source_answer": "Please enquire with IT support about the scope of technical assistance available."
+    },
+    "RU091": {
+      "question": "ரஃப்ல்ஸ் பல்கலைக்கழகத்தில் சர்வதேச மாணவர்கள் படிக்க முடியுமா?",
+      "answer": "சர்வதேச விண்ணப்பதாரர்கள் தங்களின் தற்போதைய தகுதி மற்றும் நிரல் கிடைக்கும் தன்மையைச் சரிபார்க்க அனுமதிப்பத்திரங்களைத் தொடர்பு கொள்ளலாம்.",
+      "source_question": "Can international students study at Raffles University?",
+      "source_answer": "International applicants can contact admissions to check current eligibility and programme availability."
+    },
+    "RU092": {
+      "question": "மாணவர் விசாவிற்கு நான் எவ்வாறு விண்ணப்பிப்பது?",
+      "answer": "அதிகாரப்பூர்வ சர்வதேச சேர்க்கை மற்றும் மாணவர் பாஸ் விண்ணப்ப நடைமுறைகளைப் பின்பற்றவும்.",
+      "source_question": "How do I apply for a student visa?",
+      "source_answer": "Follow the official international admission and student pass application procedures."
+    },
+    "RU093": {
+      "question": "சர்வதேச நுழைவுக்கு என்ன ஆவணங்கள் தேவை?",
+      "answer": "கல்வி ஆவணங்கள், அடையாள ஆவணங்கள் மற்றும் குடிவரவு ஆவணங்கள் ஆகியவை தேவைகளாக இருக்கலாம்.",
+      "source_question": "What documents are needed for international admission?",
+      "source_answer": "Requirements may include academic records, identification, and immigration documents."
+    },
+    "RU094": {
+      "question": "மாணவர் விசாவைச் செயலாக்குவதற்கு எவ்வளவு நேரம் ஆகும்?",
+      "answer": "செயலாக்க நேரம் மாறுபடும். தயவுசெய்து சர்வதேச மாணவர் ஆதரவு அலுவலகத்தை அணுகவும்.",
+      "source_question": "How long does student visa processing take?",
+      "source_answer": "Processing time varies. Please consult the international student support office."
+    },
+    "RU095": {
+      "question": "வெளிநாட்டு மாணவர்கள் பகுதி நேர வேலை செய்யலாமா?",
+      "answer": "வேலைவாய்ப்பு மலேசிய குடிவரவு சட்டங்கள் மற்றும் மாணவர் பாஸ் விதிமுறைகளுக்கு உட்பட்டது.",
+      "source_question": "Can international students work part-time?",
+      "source_answer": "Employment is subject to Malaysian immigration laws and student pass conditions."
+    },
+    "RU096": {
+      "question": "பல்கலைக்கழகம் தங்குமிடத்திற்கு உதவுகிறதா?",
+      "answer": "தயவுசெய்து மாணவர் சேவைகளை அணுகவும் கிடைக்கக்கூடிய தங்குமிட வழிகாட்டுதல்.",
+      "source_question": "Does the university help with accommodation?",
+      "source_answer": "Please contact student services about available accommodation guidance."
+    },
+    "RU097": {
+      "question": "எனக்கு மருத்துவ காப்பீடு தேவையா?",
+      "answer": "சர்வதேச மாணவர் ஆதரவுடன் தற்போதைய சுகாதார காப்பீட்டுத் தேவைகளை உறுதிப்படுத்தவும்.",
+      "source_question": "Do I need medical insurance?",
+      "source_answer": "Please confirm the current health insurance requirements with international student support."
+    },
+    "RU098": {
+      "question": "நான் எப்படி என் மாணவர் பாஸ் புதுப்பிக்க வேண்டும்?",
+      "answer": "உங்கள் அனுமதிப்பத்திரம் காலாவதியாகும் முன் சர்வதேச மாணவர் அலுவலகத்தை தொடர்பு கொள்ளவும்.",
+      "source_question": "How do I renew my student pass?",
+      "source_answer": "Contact the international student office before your pass expires."
+    },
+    "RU099": {
+      "question": "என் மாணவர் பாஸ் காலாவதியாகும் என்றால் என்ன?",
+      "answer": "பொருந்தக்கூடிய குடிவரவு நடைமுறைகள் தொடர்பான வழிகாட்டுதலுக்கு சர்வதேச மாணவர் அலுவலகத்தை உடனடியாக தொடர்பு கொள்ளவும்.",
+      "source_question": "What if my student pass expires?",
+      "source_answer": "Contact the international student office promptly for guidance on the applicable immigration procedures."
+    },
+    "RU100": {
+      "question": "சர்வதேச மாணவர்களுக்கு யார் உதவி செய்கிறார்கள்?",
+      "answer": "பல்கலைக்கழகத்தின் அதிகாரப்பூர்வ சேனல்கள் மூலம் சர்வதேச மாணவர் ஆதரவு அல்லது சேர்க்கை குழுவைத் தொடர்பு கொள்ளவும்.",
+      "source_question": "Who assists international students?",
+      "source_answer": "Contact the international student support or admissions team through official university channels."
+    },
+    "RU101": {
+      "question": "நான் எப்படி பட்டம் பெற விண்ணப்பிக்க முடியும்?",
+      "answer": "ரஃப்ல்ஸ் பல்கலைக்கழகத்தின் தலைவர் துணை பேராசிரியர் கிரெக் ப்ரிட்சார்ட்.",
+      "source_question": "How do I apply for graduation?",
+      "source_answer": "The president of Raffles University is Associate Professor Greg Pritchard."
+    },
+    "RU102": {
+      "question": "பட்டமளிப்பு விழா எப்போது?",
+      "answer": "2026 மாணவர் பிரதிநிதி சபையின் தலைவர் லெனீஷா நாகாலிங்கம், ஒரு கணக்கியல் மாணவர்.",
+      "source_question": "When is the graduation ceremony?",
+      "source_answer": "The 2026 Student Representative Council president is Lenisha Nagalingam, an Accountancy student."
+    },
+    "RU103": {
+      "question": "நான் பட்டம் பெறுவதற்கு தகுதியுள்ளவனா என்பதை எப்படி அறிவேன்?",
+      "answer": "மாணவர் விவகாரங்கள் மற்றும் சேவைகள் கவுண்டர் மெடினி வளாகத்தில் மேற்குக் கட்டத்தில் 1வது நிலை உள்ளது.",
+      "source_question": "How do I know if I am eligible to graduate?",
+      "source_answer": "The Student Affairs and Services counter is on Level 1 of the West Wing at the Medini campus."
+    },
+    "RU104": {
+      "question": "நான் எப்படி எனது சான்றிதழைப் பெற முடியும்?",
+      "answer": "மாணவர் விவகாரங்கள் மற்றும் சேவைகள் குழுவில் சரிபார்க்கவும்.",
+      "source_question": "How can I collect my certificate?",
+      "source_answer": "Check with Student Affairs and Services. The team handles lost and found at the Medini campus."
+    },
+    "RU105": {
+      "question": "நான் பட்டப்படிப்பு முடிந்த பிறகு என் கல்வி விவரம் பெற முடியுமா?",
+      "answer": "ஆம். மெடினி வளாகத்தில் உள்ள வடிவமைப்பு பட்டறை 3D அச்சிடும் வசதிகளைக் கொண்டுள்ளது.",
+      "source_question": "Can I get my academic transcript after graduation?",
+      "source_answer": "Yes. The design workshop at the Medini campus has 3D printing facilities."
+    },
+    "RU106": {
+      "question": "நான் பட்டமளிப்பதில் கலந்து கொள்ள முடியாவிட்டால்?",
+      "answer": "ஆம். மெடினி வளாகத்தில் ஒரு பிரத்யேக புகைப்படம் எடுத்தல் மற்றும் வீடியோகிராபி ஸ்டுடியோ உள்ளது.",
+      "source_question": "What if I cannot attend graduation?",
+      "source_answer": "Yes. The Medini campus has a dedicated Photography and Videography Studio."
+    },
+    "RU107": {
+      "question": "நான் பட்டமளிப்புக் கட்டணம் செலுத்த வேண்டுமா?",
+      "answer": "ஆம். மெடினி வளாகத்தில் ஒரு சிறப்பு தையல் அறை உள்ளது.",
+      "source_question": "Do I need to pay graduation fees?",
+      "source_answer": "Yes. There is a dedicated sewing room at the Medini campus."
+    },
+    "RU108": {
+      "question": "குடும்ப உறுப்பினர்கள் பட்டப்படிப்பில் கலந்து கொள்ளலாமா?",
+      "answer": "ஆம். மெடினி வளாகத்தில் ஒரு தனிப்பட்ட UI மற்றும் UX ஆய்வகம் உள்ளது.",
+      "source_question": "Can family members attend graduation?",
+      "source_answer": "Yes. The Medini campus has a dedicated UI and UX lab."
+    },
+    "RU109": {
+      "question": "நான் எப்படி ஒரு பட்டப்படிப்பு உடை வாடகைக்கு?",
+      "answer": "ஆம். மெடினி வளாகத்தில் ஒரு உளவியல் ஆய்வகம், ஒரு சிகிச்சை அறை மற்றும் கண்காணிப்பு மற்றும் ஆலோசனைக்கான அறை உள்ளது.",
+      "source_question": "How do I rent a graduation gown?",
+      "source_answer": "Yes. The Medini campus has a psychology lab, a therapy room, and a room for observation and consultation."
+    },
+    "RU110": {
+      "question": "எனது பட்டமளிப்பு நிலையை நான் எவ்வாறு சரிபார்க்க முடியும்?",
+      "answer": "இந்த பல்கலைக்கழகம் 2020 அக்டோபர் முதல் ரஃபிள்ஸ் பல்கலைக்கழகம் என்ற பெயரை அதிகாரப்பூர்வமாகப் பயன்படுத்துகிறது.",
+      "source_question": "How can I verify my graduation status?",
+      "source_answer": "The university has officially used the name Raffles University since October 2020."
+    },
+    "RU111": {
+      "question": "பல்கலைக்கழகம் பயிற்சி ஆதரவை வழங்குகிறதா?",
+      "answer": "பயிற்சித் தேவைகள் மற்றும் ஆதரவு தொடர்பாக உங்கள் நிகழ்ச்சித்திட்டத்தின் ஒருங்கிணைப்பாளரைத் தொடர்பு கொள்ளவும்.",
+      "source_question": "Does the university provide internship support?",
+      "source_answer": "Please contact your programme coordinator about internship requirements and support."
+    },
+    "RU112": {
+      "question": "நான் எப்படி ஒரு பயிற்சி விண்ணப்பிக்க முடியும்?",
+      "answer": "உங்கள் திட்டத்தின் பயிற்சி விண்ணப்ப வழிகாட்டுதல்களை பின்பற்றவும்.",
+      "source_question": "How do I apply for an internship?",
+      "source_answer": "Follow your programme's internship application guidelines."
+    },
+    "RU113": {
+      "question": "பல்கலைக்கழகம் தொழில் வழிகாட்டலை வழங்குகிறதா?",
+      "answer": "தயவுசெய்து மாணவர் சேவைகளிடம் கிடைக்கும் தொழில் வழிகாட்டுதல்களை விசாரிக்கவும்.",
+      "source_question": "Does the university offer career guidance?",
+      "source_answer": "Please enquire with student services about available career guidance."
+    },
+    "RU114": {
+      "question": "எப்படி நான் ஒரு இறுதி ஆண்டு திட்டம் தலைப்பு தேர்வு செய்ய வேண்டும்?",
+      "answer": "உங்கள் திட்டத் தேவைகள், ஆர்வங்கள் மற்றும் மேற்பார்வையாளரின் வழிகாட்டுதலுக்கு ஏற்ப ஒரு தலைப்பைத் தேர்ந்தெடுக்கவும்.",
+      "source_question": "How do I choose a final year project topic?",
+      "source_answer": "Choose a topic aligned with your programme requirements, interests, and supervisor's guidance."
+    },
+    "RU115": {
+      "question": "எனது இறுதி ஆண்டு திட்டத்தை எவ்வாறு சமர்ப்பிப்பது?",
+      "answer": "உங்கள் மேற்பார்வையாளரின் சமர்ப்பிப்பு வழிமுறைகளையும் அதிகாரப்பூர்வ காலக்கெடுவையும் பின்பற்றவும்.",
+      "source_question": "How do I submit my final year project?",
+      "source_answer": "Follow your supervisor's submission instructions and official deadlines."
+    },
+    "RU116": {
+      "question": "என் FYP மேற்பார்வையாளரை எப்படி தொடர்பு கொள்வது?",
+      "answer": "உங்கள் கல்வித் துறையின் தொடர்புத் தகவல் அல்லது தகவல் தொடர்பு முறையைப் பயன்படுத்தவும்.",
+      "source_question": "How do I contact my FYP supervisor?",
+      "source_answer": "Use the contact information or communication method provided by your academic department."
+    },
+    "RU117": {
+      "question": "மாணவர் கிளப்புகள் கிடைக்கின்றனவா?",
+      "answer": "தற்போது செயலில் உள்ள கிளப்புகள் மற்றும் நடவடிக்கைகள் குறித்து மாணவர் சேவைகளிடம் விசாரிக்கவும்.",
+      "source_question": "Are student clubs available?",
+      "source_answer": "Please check with student services for currently active clubs and activities."
+    },
+    "RU118": {
+      "question": "மாணவர் நிகழ்வுகளில் நான் எவ்வாறு பங்கேற்க முடியும்?",
+      "answer": "மாணவர் செயல்பாடுகளின் அதிகாரப்பூர்வ அறிவிப்புகளைத் தேடுங்கள்.",
+      "source_question": "How can I participate in student events?",
+      "source_answer": "Look for official student activity announcements."
+    },
+    "RU119": {
+      "question": "கல்லூரி அவசரநிலையில் நான் என்ன செய்ய வேண்டும்?",
+      "answer": "பாதுகாப்பான இடத்திற்குச் செல்லவும், வளாகத்தில் அவசர வழிமுறைகளைப் பின்பற்றவும், தேவைப்பட்டால் அவசர சேவைகளை தொடர்பு கொள்ளவும். மலேசியாவில், அவசரநிலைகளுக்கு 999 ஐ அழைக்கவும்.",
+      "source_question": "What should I do during a campus emergency?",
+      "source_answer": "Move to safety, follow campus emergency instructions, and contact emergency services when necessary. In Malaysia, call 999 for emergencies."
+    },
+    "RU120": {
+      "question": "நான் எப்படி பாதுகாப்பு பிரச்சினையை தெரிவிப்பேன்?",
+      "answer": "வளாக நிர்வாகம் அல்லது பொருத்தமான பாதுகாப்பு பணியாளர்களை தொடர்பு கொள்ளவும்.",
+      "source_question": "How do I report a safety concern?",
+      "source_answer": "Contact campus administration or the appropriate safety personnel."
+    },
+    "RU121": {
+      "question": "நான் எப்படி ரஃபிள்ஸ் பல்கலைக்கழகத்தைப் பார்வையிட முடியும்?",
+      "answer": "ரஃப்ளஸ் பல்கலைக்கழகத்திற்கு உங்களை வரவேற்கிறோம்! எங்கள் வளாகம் G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. நீங்கள் எங்கள் குழு தொடர்பு கொள்ளலாம் +607 5352515 ஒரு வளாகம் வருகை ஏற்பாடு பற்றி விசாரிக்க.",
+      "source_question": "How can I visit Raffles University?",
+      "source_answer": "We'd love to welcome you to Raffles University! Our campus is at G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. You can contact our team at +607 5352515 to enquire about arranging a campus visit."
+    },
+    "RU122": {
+      "question": "ரஃபிள்ஸ் பல்கலைக்கழகத்தின் முகவரி என்ன?",
+      "answer": "நீங்கள் எங்களை G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia இல் காணலாம்.",
+      "source_question": "What is the address of Raffles University?",
+      "source_answer": "You can find us at G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. Feel free to contact us if you need help planning your visit!"
+    },
+    "RU123": {
+      "question": "ரஃபிள்ஸ் பல்கலைக்கழகத்தின் தலைவர் யார்?",
+      "answer": "ரஃப்ல்ஸ் பல்கலைக்கழகத்தின் தலைவர் துணை பேராசிரியர் கிரெக் ப்ரிட்சார்ட்.",
+      "source_question": "Who is the president of Raffles University?",
+      "source_answer": "The President of Raffles University is Associate Professor Greg Pritchard."
+    },
+    "RU124": {
+      "question": "ரஃபிள்ஸ் பல்கலைக்கழகத்தின் தொடர்பு விவரங்கள் என்ன?",
+      "answer": "நீங்கள் +607 5352515 என்ற எண்ணில் ரஃப்ல்ஸ் பல்கலைக்கழகத்தை தொடர்பு கொள்ளலாம் அல்லது enquiry@raffles-university.edu.my என்ற மின்னஞ்சல் மூலம் தொடர்பு கொள்ளலாம். வேறு என்ன செய்ய முடியும்?",
+      "source_question": "What are Raffles University's contact details?",
+      "source_answer": "You can contact Raffles University at +607 5352515, or email enquiry@raffles-university.edu.my. How else can I help?"
+    },
+    "RU125": {
+      "question": "ரஃபிள்ஸ் பல்கலைக்கழகம் எத்தனை மணிக்கு திறக்கப்படுகிறது?",
+      "answer": "ரஃப்ல்ஸ் பல்கலைக்கழகத்தின் வெளியிடப்பட்ட செயல்பாட்டு நேரம் திங்கள் முதல் வெள்ளி வரை காலை 8.30 மணி முதல் மாலை 5.30 மணி வரை ஆகும். வருகைக்கு முன் கிடைக்கும் தன்மையை உறுதிப்படுத்தவும்.",
+      "source_question": "What time does Raffles University open?",
+      "source_answer": "Raffles University's published operating hours are Monday to Friday, from 8:30 AM to 5:30 PM. Please confirm availability before visiting."
+    },
+    "RU126": {
+      "question": "2026 இல் மாணவர் கவுன்சிலின் தலைவர் யார்?",
+      "answer": "2026 ஆம் ஆண்டிற்கான ரஃபிள்ஸ் பல்கலைக்கழக மாணவர் பிரதிநிதி சபையின் தலைவர் லெனீஷா நாகலிங்கம் ஆவார்.",
+      "source_question": "Who is the student council president in 2026?",
+      "source_answer": "The Raffles University Student Representative Council President for 2026 is Lenisha Nagalingam."
+    }
+  }
+}

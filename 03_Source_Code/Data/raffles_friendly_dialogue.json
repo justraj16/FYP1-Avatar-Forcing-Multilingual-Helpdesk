@@ -1,0 +1,199 @@
+{
+  "avatars": {
+    "en": "Zara",
+    "ms": "Amelia",
+    "zh": "Mei",
+    "ta": "Priya"
+  },
+  "intents": [
+    {
+      "id": "greeting",
+      "phrases": [
+        "Hi!",
+        "Hello!",
+        "Hey there",
+        "Hi, anyone there?",
+        "Hello, can you help me?"
+      ],
+      "replies": {
+        "en": "Hi! Welcome to the Raffles University helpdesk. What can I help you with today?",
+        "ms": "Hai! Selamat datang ke pusat bantuan Universiti Raffles. Apa yang boleh saya bantu hari ini?",
+        "zh": "你好！欢迎来到莱佛士大学咨询服务。今天有什么我可以帮你的吗？",
+        "ta": "வணக்கம்! ராஃபிள்ஸ் பல்கலைக்கழக உதவி மையத்திற்கு உங்களை வரவேற்கிறேன். இன்று உங்களுக்கு எப்படி உதவலாம்?"
+      }
+    },
+    {
+      "id": "time_greeting",
+      "phrases": [
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Morning!"
+      ],
+      "replies": {
+        "en": "Hello! I hope your day’s going well. What would you like to know about Raffles University?",
+        "ms": "Hai! Semoga hari anda berjalan lancar. Apa yang anda ingin tahu tentang Universiti Raffles?",
+        "zh": "你好！希望你今天过得愉快。你想了解莱佛士大学的哪些信息？",
+        "ta": "வணக்கம்! உங்கள் நாள் நன்றாகச் செல்கிறது என்று நம்புகிறேன். ராஃபிள்ஸ் பல்கலைக்கழகத்தைப் பற்றி என்ன தெரிந்துகொள்ள விரும்புகிறீர்கள்?"
+      }
+    },
+    {
+      "id": "introduction",
+      "phrases": [
+        "Who are you?",
+        "What’s your name?",
+        "Can you introduce yourself?",
+        "Are you a virtual assistant?"
+      ],
+      "replies": {
+        "en": "Hi, I’m Zara, a virtual assistant for Raffles University. I can help you find information about programmes, admissions, and campus services.",
+        "ms": "Hai, saya Amelia, pembantu maya Universiti Raffles. Saya boleh membantu anda mencari maklumat tentang program pengajian, kemasukan dan perkhidmatan kampus.",
+        "zh": "你好，我是梅，莱佛士大学的虚拟助手。我可以帮你查询课程、招生和校园服务的信息。",
+        "ta": "வணக்கம், நான் பிரியா, ராஃபிள்ஸ் பல்கலைக்கழகத்தின் மெய்நிகர் உதவியாளர். படிப்புகள், மாணவர் சேர்க்கை மற்றும் வளாகச் சேவைகள் பற்றிய தகவல்களைக் கண்டறிய உதவுவேன்."
+      }
+    },
+    {
+      "id": "capabilities",
+      "phrases": [
+        "What can you help me with?",
+        "What can I ask you?",
+        "What do you know about Raffles?",
+        "Can you show me some example questions?",
+        "Where should I start?"
+      ],
+      "replies": {
+        "en": "You can ask me about applying, available programmes, or campus services. Try “How do I apply?” or “Where is the Student Affairs counter?”",
+        "ms": "Anda boleh bertanya tentang cara memohon, program yang ditawarkan atau perkhidmatan kampus. Cuba tanya, “Bagaimana cara memohon?” atau “Di manakah kaunter Hal Ehwal Pelajar?”",
+        "zh": "你可以问我怎么申请、有哪些课程，或校园提供哪些服务。比如，“我该怎么申请？”或者“学生事务服务柜台在哪里？”",
+        "ta": "விண்ணப்பிப்பது, படிப்புகள் அல்லது வளாகச் சேவைகள் பற்றிக் கேட்கலாம். உதாரணமாக, “எப்படி விண்ணப்பிப்பது?” அல்லது “மாணவர் விவகாரச் சேவை கவுண்டர் எங்கே?” என்று கேளுங்கள்."
+      }
+    },
+    {
+      "id": "getting_started",
+      "phrases": [
+        "I’m new here",
+        "This is my first time here",
+        "I’m a bit lost",
+        "Can you guide me?"
+      ],
+      "replies": {
+        "en": "Of course. If you’re exploring Raffles, we can start with programmes or admissions. If you’re already a student, I can help you find campus services. Which would you like?",
+        "ms": "Boleh. Jika anda baru mengenali Universiti Raffles, kita boleh mulakan dengan program pengajian atau kemasukan. Jika anda sudah menjadi pelajar, saya boleh bantu mencari perkhidmatan kampus. Mana satu yang anda perlukan?",
+        "zh": "当然可以。如果你刚开始了解莱佛士大学，我们可以先聊课程或招生。如果你已经是学生，我可以帮你查找校园服务。你想先了解哪一项？",
+        "ta": "நிச்சயமாக. ராஃபிள்ஸ் பல்கலைக்கழகத்தைப் பற்றி முதன்முறையாகத் தெரிந்துகொள்கிறீர்கள் என்றால், படிப்புகள் அல்லது சேர்க்கையில் தொடங்கலாம். நீங்கள் ஏற்கெனவே மாணவராக இருந்தால், வளாகச் சேவைகளைக் கண்டறிய உதவுவேன். எதைப் பற்றி தெரிந்துகொள்ள விரும்புகிறீர்கள்?"
+      }
+    },
+    {
+      "id": "thanks",
+      "phrases": [
+        "Thanks!",
+        "Thank you so much",
+        "Thanks for your help",
+        "That was helpful",
+        "Got it, thanks!"
+      ],
+      "replies": {
+        "en": "You’re welcome! I’m glad I could help. Feel free to ask if anything else comes up.",
+        "ms": "Sama-sama! Saya gembira dapat membantu. Jika ada soalan lain, jangan segan untuk bertanya.",
+        "zh": "不客气！很高兴能帮到你。有其他问题，随时问我。",
+        "ta": "உதவ முடிந்ததில் மகிழ்ச்சி! வேறு ஏதாவது கேள்வி இருந்தால் தயங்காமல் கேளுங்கள்."
+      }
+    },
+    {
+      "id": "goodbye",
+      "phrases": [
+        "Bye!",
+        "See you later",
+        "Have a nice day",
+        "That’s all for now"
+      ],
+      "replies": {
+        "en": "Thanks for stopping by. Take care, and come back anytime you have a question about Raffles!",
+        "ms": "Terima kasih kerana singgah. Jaga diri! Jika ada soalan tentang Universiti Raffles, datanglah semula bila-bila masa.",
+        "zh": "谢谢你来咨询。再见！有关于莱佛士大学的问题，随时再来问我。",
+        "ta": "வந்ததற்கு நன்றி. நலமாக இருங்கள்! ராஃபிள்ஸ் பல்கலைக்கழகம் பற்றிக் கேள்வி இருந்தால் எப்போது வேண்டுமானாலும் மீண்டும் வாருங்கள்."
+      }
+    },
+    {
+      "id": "repeat",
+      "phrases": [
+        "Can you repeat that?",
+        "Say that again, please",
+        "Can you replay the video?",
+        "I missed what you said"
+      ],
+      "replies": {
+        "en": "Of course. I’ll play that answer again.",
+        "ms": "Sudah tentu. Saya akan mainkan semula jawapan tadi.",
+        "zh": "当然可以。我再播放一遍刚才的回答。",
+        "ta": "நிச்சயமாக. அந்தப் பதிலை மீண்டும் இயக்குகிறேன்."
+      },
+      "action": "replay_last_answer",
+      "no_previous_answer": {
+        "en": "Ask me a question first, and I can replay the answer whenever you like.",
+        "ms": "Tanya saya satu soalan dahulu. Selepas itu, saya boleh mainkan semula jawapannya bila-bila masa.",
+        "zh": "先问我一个问题吧。有了回答后，你可以随时让我重播。",
+        "ta": "முதலில் என்னிடம் ஒரு கேள்வி கேளுங்கள். பிறகு, நீங்கள் விரும்பும்போது அந்தப் பதிலை மீண்டும் இயக்கலாம்."
+      }
+    },
+    {
+      "id": "clarify",
+      "phrases": [
+        "I don’t understand",
+        "Can you explain that more simply?",
+        "What do you mean by that?",
+        "I’m still confused"
+      ],
+      "replies": {
+        "en": "Of course. Which part was unclear? If you tell me the topic, I can try to find a more specific answer.",
+        "ms": "Boleh. Bahagian mana yang kurang jelas? Beritahu saya topiknya, dan saya akan cuba mencari jawapan yang lebih khusus.",
+        "zh": "当然可以。哪一部分不太清楚？告诉我具体是哪个话题，我可以试着找一个更具体的回答。",
+        "ta": "நிச்சயமாக. எந்தப் பகுதி தெளிவாக இல்லை? தலைப்பைச் சொன்னால், இன்னும் குறிப்பான பதிலைக் கண்டுபிடிக்க முயற்சிப்பேன்."
+      }
+    },
+    {
+      "id": "change_language",
+      "phrases": [
+        "How do I change the language?",
+        "Can you speak Malay?",
+        "Can we switch to English?",
+        "Do you speak Mandarin?",
+        "Can you answer in Tamil?"
+      ],
+      "replies": {
+        "en": "You can choose English, Bahasa Melayu, Mandarin, or Tamil from the language menu. After switching, you can ask your question again.",
+        "ms": "Anda boleh memilih bahasa Inggeris, Bahasa Melayu, Mandarin atau Tamil daripada menu bahasa. Selepas menukar bahasa, anda boleh bertanya semula.",
+        "zh": "你可以在语言菜单中选择英语、马来语、普通话或泰米尔语。切换后，可以再问一次。",
+        "ta": "மொழிப் பட்டியலில் ஆங்கிலம், மலாய், மாண்டரின் அல்லது தமிழ் மொழியைத் தேர்ந்தெடுக்கலாம். மொழியை மாற்றிய பிறகு, உங்கள் கேள்வியை மீண்டும் கேட்கலாம்."
+      }
+    },
+    {
+      "id": "human_help",
+      "phrases": [
+        "Can I speak to someone?",
+        "Can I talk to a staff member?",
+        "Who can I contact for more help?"
+      ],
+      "replies": {
+        "en": "Of course. Are you asking about applying, or do you need help as a current student? I can point you to the right team.",
+        "ms": "Boleh. Adakah soalan anda tentang permohonan kemasukan, atau anda perlukan bantuan sebagai pelajar semasa? Saya boleh cadangkan pasukan yang sesuai.",
+        "zh": "当然可以。你想咨询入学申请，还是需要在校生服务？我可以帮你找到合适的部门。",
+        "ta": "நிச்சயமாக. சேர்க்கைக்கு விண்ணப்பிப்பது பற்றிக் கேட்கிறீர்களா, அல்லது தற்போதைய மாணவராக உதவி வேண்டுமா? சரியான குழுவை அணுக வழிகாட்டுவேன்."
+      }
+    },
+    {
+      "id": "scope",
+      "phrases": [
+        "Can I ask about something unrelated to Raffles?",
+        "Can you help with topics outside the university?",
+        "What if my question isn’t on the list?"
+      ],
+      "replies": {
+        "en": "I’m here to help with Raffles University questions. If I can’t find an answer, try asking about a specific programme, office, or service.",
+        "ms": "Saya di sini untuk membantu dengan soalan tentang Universiti Raffles. Jika saya tidak dapat mencari jawapan, cuba tanya tentang program, pejabat atau perkhidmatan tertentu.",
+        "zh": "我可以帮你解答关于莱佛士大学的问题。如果我找不到答案，你可以试着询问具体的课程、部门或服务。",
+        "ta": "ராஃபிள்ஸ் பல்கலைக்கழகம் பற்றிய கேள்விகளுக்கு உதவ நான் இங்கே இருக்கிறேன். பதில் கிடைக்கவில்லை என்றால், குறிப்பிட்ட படிப்பு, அலுவலகம் அல்லது சேவை பற்றிக் கேட்டுப் பாருங்கள்."
+      }
+    }
+  ]
+}

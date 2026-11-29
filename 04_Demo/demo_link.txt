@@ -1,0 +1,9 @@
+FYP1 Prototype Demonstration Video
+==================================
+Avatar-Forcing-Inspired Multilingual Virtual Helpdesk for Raffles University
+KavieRaj ElanGovan (BAI_B2009F-2409001)
+
+The demonstration video is hosted on YouTube (unlisted) because the
+video file (179 MB) exceeds GitHub's file size limit.
+
+https://youtu.be/K_KYpgl6Uno

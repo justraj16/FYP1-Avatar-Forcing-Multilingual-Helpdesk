@@ -1,0 +1,943 @@
+[
+  {
+    "id": "RU001",
+    "category": "General Information",
+    "question": "What is Raffles University?",
+    "answer": "Raffles University is a private university in Johor, Malaysia.",
+    "language": "en"
+  },
+  {
+    "id": "RU002",
+    "category": "General Information",
+    "question": "Where is Raffles University located?",
+    "answer": "Raffles University is located in Johor, Malaysia. Please check the official website for the current campus address.",
+    "language": "en"
+  },
+  {
+    "id": "RU003",
+    "category": "General Information",
+    "question": "Is Raffles University a private university?",
+    "answer": "Yes, Raffles University is a private university.",
+    "language": "en"
+  },
+  {
+    "id": "RU004",
+    "category": "General Information",
+    "question": "What is the official website?",
+    "answer": "You can visit https://raffles-university.edu.my/ for university information.",
+    "language": "en"
+  },
+  {
+    "id": "RU005",
+    "category": "General Information",
+    "question": "How can I contact Raffles University?",
+    "answer": "You can find the latest contact details on the university's official website.",
+    "language": "en"
+  },
+  {
+    "id": "RU006",
+    "category": "General Information",
+    "question": "What are the university operating hours?",
+    "answer": "Operating hours may differ by department. Please contact the university to confirm.",
+    "language": "en"
+  },
+  {
+    "id": "RU007",
+    "category": "General Information",
+    "question": "Can I visit the campus?",
+    "answer": "You can contact the university to enquire about campus visits.",
+    "language": "en"
+  },
+  {
+    "id": "RU008",
+    "category": "General Information",
+    "question": "Does Raffles University offer higher education programmes?",
+    "answer": "Yes, the university offers higher education programmes. Please check the official programme listings.",
+    "language": "en"
+  },
+  {
+    "id": "RU009",
+    "category": "General Information",
+    "question": "How can I get information about the university?",
+    "answer": "You can explore the official website or contact the admissions team.",
+    "language": "en"
+  },
+  {
+    "id": "RU010",
+    "category": "General Information",
+    "question": "Can parents contact the university?",
+    "answer": "Yes. Parents can contact the university for general information, subject to student privacy rules.",
+    "language": "en"
+  },
+  {
+    "id": "RU011",
+    "category": "Admissions",
+    "question": "How do I apply to Raffles University?",
+    "answer": "Visit the university's official admissions page to check the application process and required documents.",
+    "language": "en"
+  },
+  {
+    "id": "RU012",
+    "category": "Admissions",
+    "question": "Can I apply online?",
+    "answer": "Please check the official admissions page for available application methods.",
+    "language": "en"
+  },
+  {
+    "id": "RU013",
+    "category": "Admissions",
+    "question": "What are the entry requirements?",
+    "answer": "Entry requirements depend on your chosen programme and qualifications.",
+    "language": "en"
+  },
+  {
+    "id": "RU014",
+    "category": "Admissions",
+    "question": "When is the next intake?",
+    "answer": "Please contact admissions for the latest intake dates.",
+    "language": "en"
+  },
+  {
+    "id": "RU015",
+    "category": "Admissions",
+    "question": "What documents are needed for admission?",
+    "answer": "Common documents include identification and academic transcripts. Confirm the full list with admissions.",
+    "language": "en"
+  },
+  {
+    "id": "RU016",
+    "category": "Admissions",
+    "question": "Can international students apply?",
+    "answer": "International applicants can enquire about available programmes and admission requirements.",
+    "language": "en"
+  },
+  {
+    "id": "RU017",
+    "category": "Admissions",
+    "question": "How long does an application take?",
+    "answer": "Processing times depend on the application and document verification.",
+    "language": "en"
+  },
+  {
+    "id": "RU018",
+    "category": "Admissions",
+    "question": "How can I check my application status?",
+    "answer": "Contact the admissions team through the official communication channels.",
+    "language": "en"
+  },
+  {
+    "id": "RU019",
+    "category": "Admissions",
+    "question": "Can I change my chosen programme?",
+    "answer": "Please ask admissions whether a programme change is possible at your current application stage.",
+    "language": "en"
+  },
+  {
+    "id": "RU020",
+    "category": "Admissions",
+    "question": "Who should I contact about admission?",
+    "answer": "The admissions team can assist you with applications, programme eligibility, and intake information.",
+    "language": "en"
+  },
+  {
+    "id": "RU021",
+    "category": "Programmes",
+    "question": "What courses are available?",
+    "answer": "You can explore the latest programmes on the official Raffles University website.",
+    "language": "en"
+  },
+  {
+    "id": "RU022",
+    "category": "Programmes",
+    "question": "Does the university offer undergraduate degrees?",
+    "answer": "Please check the current undergraduate programme listings.",
+    "language": "en"
+  },
+  {
+    "id": "RU023",
+    "category": "Programmes",
+    "question": "Does the university offer postgraduate degrees?",
+    "answer": "Please review the current postgraduate programme listings.",
+    "language": "en"
+  },
+  {
+    "id": "RU024",
+    "category": "Programmes",
+    "question": "Are diploma programmes available?",
+    "answer": "Please refer to the university's current programme catalogue.",
+    "language": "en"
+  },
+  {
+    "id": "RU025",
+    "category": "Programmes",
+    "question": "Does the university offer business programmes?",
+    "answer": "Check the official programme catalogue for currently available business-related courses.",
+    "language": "en"
+  },
+  {
+    "id": "RU026",
+    "category": "Programmes",
+    "question": "Does the university offer design programmes?",
+    "answer": "Please review the current design-related programme listings.",
+    "language": "en"
+  },
+  {
+    "id": "RU027",
+    "category": "Programmes",
+    "question": "Are computer science programmes available?",
+    "answer": "Please check the current computing-related programme listings and entry requirements.",
+    "language": "en"
+  },
+  {
+    "id": "RU028",
+    "category": "Programmes",
+    "question": "How long does a degree programme take?",
+    "answer": "Programme duration depends on the qualification, study mode, and curriculum.",
+    "language": "en"
+  },
+  {
+    "id": "RU029",
+    "category": "Programmes",
+    "question": "Can I study part-time?",
+    "answer": "Please ask admissions which programmes support part-time study.",
+    "language": "en"
+  },
+  {
+    "id": "RU030",
+    "category": "Programmes",
+    "question": "How do I choose a suitable programme?",
+    "answer": "Consider your interests, qualifications, career goals, and the programme curriculum.",
+    "language": "en"
+  },
+  {
+    "id": "RU031",
+    "category": "Fees and Scholarships",
+    "question": "How much are the tuition fees?",
+    "answer": "Tuition fees vary by programme and intake. Please request the latest fee schedule.",
+    "language": "en"
+  },
+  {
+    "id": "RU032",
+    "category": "Fees and Scholarships",
+    "question": "Where can I check my tuition fees?",
+    "answer": "Please refer to your official fee statement or contact the finance department.",
+    "language": "en"
+  },
+  {
+    "id": "RU033",
+    "category": "Fees and Scholarships",
+    "question": "How can I pay my tuition fees?",
+    "answer": "Please follow the approved payment methods listed in your official fee instructions.",
+    "language": "en"
+  },
+  {
+    "id": "RU034",
+    "category": "Fees and Scholarships",
+    "question": "Can I pay tuition fees in instalments?",
+    "answer": "Please contact the finance department about available payment arrangements.",
+    "language": "en"
+  },
+  {
+    "id": "RU035",
+    "category": "Fees and Scholarships",
+    "question": "Does the university offer scholarships?",
+    "answer": "You can enquire about currently available scholarships and their eligibility requirements.",
+    "language": "en"
+  },
+  {
+    "id": "RU036",
+    "category": "Fees and Scholarships",
+    "question": "How do I apply for a scholarship?",
+    "answer": "Check the scholarship application requirements and deadlines with the university.",
+    "language": "en"
+  },
+  {
+    "id": "RU037",
+    "category": "Fees and Scholarships",
+    "question": "Are there scholarships for international students?",
+    "answer": "Please ask admissions about scholarship eligibility for international applicants.",
+    "language": "en"
+  },
+  {
+    "id": "RU038",
+    "category": "Fees and Scholarships",
+    "question": "What happens if I pay my fees late?",
+    "answer": "Late-payment procedures depend on university policy. Contact finance for guidance.",
+    "language": "en"
+  },
+  {
+    "id": "RU039",
+    "category": "Fees and Scholarships",
+    "question": "How do I get a payment receipt?",
+    "answer": "Contact the finance department or check the approved student payment system.",
+    "language": "en"
+  },
+  {
+    "id": "RU040",
+    "category": "Fees and Scholarships",
+    "question": "Can I request a tuition fee refund?",
+    "answer": "Refund eligibility depends on the university's official refund policy.",
+    "language": "en"
+  },
+  {
+    "id": "RU041",
+    "category": "Academic Information",
+    "question": "How do I check my class timetable?",
+    "answer": "Check the official timetable provided by your programme or academic department.",
+    "language": "en"
+  },
+  {
+    "id": "RU042",
+    "category": "Academic Information",
+    "question": "How do I register for subjects?",
+    "answer": "Follow the subject registration instructions issued by your academic department.",
+    "language": "en"
+  },
+  {
+    "id": "RU043",
+    "category": "Academic Information",
+    "question": "What is a semester?",
+    "answer": "A semester is an academic study period during which students attend classes and complete assessments.",
+    "language": "en"
+  },
+  {
+    "id": "RU044",
+    "category": "Academic Information",
+    "question": "How many subjects can I take?",
+    "answer": "The permitted study load depends on your programme and academic regulations.",
+    "language": "en"
+  },
+  {
+    "id": "RU045",
+    "category": "Academic Information",
+    "question": "How do I contact my lecturer?",
+    "answer": "Use the official university communication channels or the contact details provided in your course.",
+    "language": "en"
+  },
+  {
+    "id": "RU046",
+    "category": "Academic Information",
+    "question": "What should I do if I miss a class?",
+    "answer": "Inform your lecturer and review the missed learning materials.",
+    "language": "en"
+  },
+  {
+    "id": "RU047",
+    "category": "Academic Information",
+    "question": "Can I change my class schedule?",
+    "answer": "Please contact your academic department about timetable changes.",
+    "language": "en"
+  },
+  {
+    "id": "RU048",
+    "category": "Academic Information",
+    "question": "How do I check my attendance?",
+    "answer": "Use the attendance method provided by your lecturer or academic department.",
+    "language": "en"
+  },
+  {
+    "id": "RU049",
+    "category": "Academic Information",
+    "question": "What happens if my attendance is low?",
+    "answer": "Attendance requirements and consequences depend on university policy.",
+    "language": "en"
+  },
+  {
+    "id": "RU050",
+    "category": "Academic Information",
+    "question": "How do I request academic advice?",
+    "answer": "Contact your programme coordinator or academic advisor.",
+    "language": "en"
+  },
+  {
+    "id": "RU051",
+    "category": "Examinations",
+    "question": "When are the examinations?",
+    "answer": "Examination dates are provided through the official academic timetable.",
+    "language": "en"
+  },
+  {
+    "id": "RU052",
+    "category": "Examinations",
+    "question": "Where can I check my exam timetable?",
+    "answer": "Please refer to the official exam schedule published by your academic department.",
+    "language": "en"
+  },
+  {
+    "id": "RU053",
+    "category": "Examinations",
+    "question": "What should I bring to an examination?",
+    "answer": "Follow the examination instructions and bring any required identification and permitted materials.",
+    "language": "en"
+  },
+  {
+    "id": "RU054",
+    "category": "Examinations",
+    "question": "What happens if I miss an exam?",
+    "answer": "Contact your academic department immediately and explain the circumstances.",
+    "language": "en"
+  },
+  {
+    "id": "RU055",
+    "category": "Examinations",
+    "question": "Can I retake a failed examination?",
+    "answer": "Resit eligibility and procedures depend on the academic regulations.",
+    "language": "en"
+  },
+  {
+    "id": "RU056",
+    "category": "Examinations",
+    "question": "How do I check my examination results?",
+    "answer": "Use the official results publication method communicated by the university.",
+    "language": "en"
+  },
+  {
+    "id": "RU057",
+    "category": "Examinations",
+    "question": "Can I appeal my examination results?",
+    "answer": "Please ask the academic department about the official results appeal procedure.",
+    "language": "en"
+  },
+  {
+    "id": "RU058",
+    "category": "Examinations",
+    "question": "What is a passing grade?",
+    "answer": "Passing requirements depend on the programme and assessment regulations.",
+    "language": "en"
+  },
+  {
+    "id": "RU059",
+    "category": "Examinations",
+    "question": "How is my final grade calculated?",
+    "answer": "Your final grade is calculated according to the assessment breakdown in your course outline.",
+    "language": "en"
+  },
+  {
+    "id": "RU060",
+    "category": "Examinations",
+    "question": "What if I am sick during an exam?",
+    "answer": "Notify your academic department promptly and ask about the required supporting documents.",
+    "language": "en"
+  },
+  {
+    "id": "RU061",
+    "category": "Student Services",
+    "question": "How do I get my student ID card?",
+    "answer": "Contact student services to confirm the student ID application or collection process.",
+    "language": "en"
+  },
+  {
+    "id": "RU062",
+    "category": "Student Services",
+    "question": "What should I do if I lose my student ID?",
+    "answer": "Report the loss to student services and ask about replacement procedures.",
+    "language": "en"
+  },
+  {
+    "id": "RU063",
+    "category": "Student Services",
+    "question": "How do I request a student confirmation letter?",
+    "answer": "Contact the relevant student administration office.",
+    "language": "en"
+  },
+  {
+    "id": "RU064",
+    "category": "Student Services",
+    "question": "How do I update my personal information?",
+    "answer": "Follow the official student record update procedure.",
+    "language": "en"
+  },
+  {
+    "id": "RU065",
+    "category": "Student Services",
+    "question": "Where can I get student support?",
+    "answer": "Student services can guide you to the appropriate support department.",
+    "language": "en"
+  },
+  {
+    "id": "RU066",
+    "category": "Student Services",
+    "question": "How do I request an official transcript?",
+    "answer": "Please contact the registrar or relevant academic administration department.",
+    "language": "en"
+  },
+  {
+    "id": "RU067",
+    "category": "Student Services",
+    "question": "How do I apply for a leave of absence?",
+    "answer": "Contact your programme coordinator to check the application procedure.",
+    "language": "en"
+  },
+  {
+    "id": "RU068",
+    "category": "Student Services",
+    "question": "Can I withdraw from my programme?",
+    "answer": "Please speak with the academic administration team about the official withdrawal process.",
+    "language": "en"
+  },
+  {
+    "id": "RU069",
+    "category": "Student Services",
+    "question": "How can I submit feedback?",
+    "answer": "Use the official university feedback or student support channels.",
+    "language": "en"
+  },
+  {
+    "id": "RU070",
+    "category": "Student Services",
+    "question": "How do I make a student complaint?",
+    "answer": "Contact student services to ask about the formal complaint procedure.",
+    "language": "en"
+  },
+  {
+    "id": "RU071",
+    "category": "Campus Facilities",
+    "question": "Does the university have a library?",
+    "answer": "Please check the current campus facilities information for library services.",
+    "language": "en"
+  },
+  {
+    "id": "RU072",
+    "category": "Campus Facilities",
+    "question": "How can I access library resources?",
+    "answer": "Contact library services for access instructions and available resources.",
+    "language": "en"
+  },
+  {
+    "id": "RU073",
+    "category": "Campus Facilities",
+    "question": "Is Wi-Fi available on campus?",
+    "answer": "Please contact campus IT support for current Wi-Fi availability and access instructions.",
+    "language": "en"
+  },
+  {
+    "id": "RU074",
+    "category": "Campus Facilities",
+    "question": "Are computer labs available?",
+    "answer": "Check with your programme or campus administration for computer lab availability.",
+    "language": "en"
+  },
+  {
+    "id": "RU075",
+    "category": "Campus Facilities",
+    "question": "Is parking available?",
+    "answer": "Please enquire about current campus parking arrangements.",
+    "language": "en"
+  },
+  {
+    "id": "RU076",
+    "category": "Campus Facilities",
+    "question": "Is there a cafeteria?",
+    "answer": "Please check the current campus food and dining facilities.",
+    "language": "en"
+  },
+  {
+    "id": "RU077",
+    "category": "Campus Facilities",
+    "question": "Are study rooms available?",
+    "answer": "Ask student services about available study spaces and booking procedures.",
+    "language": "en"
+  },
+  {
+    "id": "RU078",
+    "category": "Campus Facilities",
+    "question": "Does the university provide accommodation?",
+    "answer": "Please contact student services to enquire about accommodation assistance.",
+    "language": "en"
+  },
+  {
+    "id": "RU079",
+    "category": "Campus Facilities",
+    "question": "Are there recreational facilities?",
+    "answer": "Check the university's current campus facilities information.",
+    "language": "en"
+  },
+  {
+    "id": "RU080",
+    "category": "Campus Facilities",
+    "question": "How can I report a facility problem?",
+    "answer": "Report the issue to campus administration or the relevant facilities support team.",
+    "language": "en"
+  },
+  {
+    "id": "RU081",
+    "category": "IT Support",
+    "question": "How do I access the student portal?",
+    "answer": "Use the official student portal link provided by the university.",
+    "language": "en"
+  },
+  {
+    "id": "RU082",
+    "category": "IT Support",
+    "question": "I forgot my student portal password. What should I do?",
+    "answer": "Use the official password recovery method or contact IT support.",
+    "language": "en"
+  },
+  {
+    "id": "RU083",
+    "category": "IT Support",
+    "question": "How do I access my university email?",
+    "answer": "Follow the official email setup instructions provided by university IT.",
+    "language": "en"
+  },
+  {
+    "id": "RU084",
+    "category": "IT Support",
+    "question": "My university email is not working. What should I do?",
+    "answer": "Check your internet connection and account credentials, then contact IT support.",
+    "language": "en"
+  },
+  {
+    "id": "RU085",
+    "category": "IT Support",
+    "question": "How do I connect to campus Wi-Fi?",
+    "answer": "Ask IT support for the approved Wi-Fi network and login instructions.",
+    "language": "en"
+  },
+  {
+    "id": "RU086",
+    "category": "IT Support",
+    "question": "I cannot log in to the learning platform. What should I do?",
+    "answer": "Check the official login instructions and contact IT support if the issue continues.",
+    "language": "en"
+  },
+  {
+    "id": "RU087",
+    "category": "IT Support",
+    "question": "Can I change my university password?",
+    "answer": "Use the approved account management or password reset procedure.",
+    "language": "en"
+  },
+  {
+    "id": "RU088",
+    "category": "IT Support",
+    "question": "How do I report a technical issue?",
+    "answer": "Contact IT support and describe the problem and any error messages.",
+    "language": "en"
+  },
+  {
+    "id": "RU089",
+    "category": "IT Support",
+    "question": "What should I do if my student account is locked?",
+    "answer": "Contact IT support or follow the official account recovery process.",
+    "language": "en"
+  },
+  {
+    "id": "RU090",
+    "category": "IT Support",
+    "question": "Can the university help with laptop problems?",
+    "answer": "Please enquire with IT support about the scope of technical assistance available.",
+    "language": "en"
+  },
+  {
+    "id": "RU091",
+    "category": "International Students",
+    "question": "Can international students study at Raffles University?",
+    "answer": "International applicants can contact admissions to check current eligibility and programme availability.",
+    "language": "en"
+  },
+  {
+    "id": "RU092",
+    "category": "International Students",
+    "question": "How do I apply for a student visa?",
+    "answer": "Follow the official international admission and student pass application procedures.",
+    "language": "en"
+  },
+  {
+    "id": "RU093",
+    "category": "International Students",
+    "question": "What documents are needed for international admission?",
+    "answer": "Requirements may include academic records, identification, and immigration documents.",
+    "language": "en"
+  },
+  {
+    "id": "RU094",
+    "category": "International Students",
+    "question": "How long does student visa processing take?",
+    "answer": "Processing time varies. Please consult the international student support office.",
+    "language": "en"
+  },
+  {
+    "id": "RU095",
+    "category": "International Students",
+    "question": "Can international students work part-time?",
+    "answer": "Employment is subject to Malaysian immigration laws and student pass conditions.",
+    "language": "en"
+  },
+  {
+    "id": "RU096",
+    "category": "International Students",
+    "question": "Does the university help with accommodation?",
+    "answer": "Please contact student services about available accommodation guidance.",
+    "language": "en"
+  },
+  {
+    "id": "RU097",
+    "category": "International Students",
+    "question": "Do I need medical insurance?",
+    "answer": "Please confirm the current health insurance requirements with international student support.",
+    "language": "en"
+  },
+  {
+    "id": "RU098",
+    "category": "International Students",
+    "question": "How do I renew my student pass?",
+    "answer": "Contact the international student office before your pass expires.",
+    "language": "en"
+  },
+  {
+    "id": "RU099",
+    "category": "International Students",
+    "question": "What if my student pass expires?",
+    "answer": "Contact the international student office promptly for guidance on the applicable immigration procedures.",
+    "language": "en"
+  },
+  {
+    "id": "RU100",
+    "category": "International Students",
+    "question": "Who assists international students?",
+    "answer": "Contact the international student support or admissions team through official university channels.",
+    "language": "en"
+  },
+  {
+    "id": "RU101",
+    "category": "Graduation",
+    "question": "How do I apply for graduation?",
+    "answer": "Check the official graduation eligibility requirements and application procedure.",
+    "language": "en"
+  },
+  {
+    "id": "RU102",
+    "category": "Graduation",
+    "question": "When is the graduation ceremony?",
+    "answer": "Graduation ceremony dates are announced by the university.",
+    "language": "en"
+  },
+  {
+    "id": "RU103",
+    "category": "Graduation",
+    "question": "How do I know if I am eligible to graduate?",
+    "answer": "Confirm your academic completion and administrative requirements with the university.",
+    "language": "en"
+  },
+  {
+    "id": "RU104",
+    "category": "Graduation",
+    "question": "How can I collect my certificate?",
+    "answer": "Follow the official certificate collection instructions.",
+    "language": "en"
+  },
+  {
+    "id": "RU105",
+    "category": "Graduation",
+    "question": "Can I get my academic transcript after graduation?",
+    "answer": "Contact the relevant academic administration office about transcript requests.",
+    "language": "en"
+  },
+  {
+    "id": "RU106",
+    "category": "Graduation",
+    "question": "What if I cannot attend graduation?",
+    "answer": "Please ask the graduation office about alternative arrangements.",
+    "language": "en"
+  },
+  {
+    "id": "RU107",
+    "category": "Graduation",
+    "question": "Do I need to pay graduation fees?",
+    "answer": "Please check the current graduation fee information provided by the university.",
+    "language": "en"
+  },
+  {
+    "id": "RU108",
+    "category": "Graduation",
+    "question": "Can family members attend graduation?",
+    "answer": "Guest arrangements depend on the official ceremony guidelines.",
+    "language": "en"
+  },
+  {
+    "id": "RU109",
+    "category": "Graduation",
+    "question": "How do I rent a graduation gown?",
+    "answer": "Please follow the graduation attire instructions issued by the university.",
+    "language": "en"
+  },
+  {
+    "id": "RU110",
+    "category": "Graduation",
+    "question": "How can I verify my graduation status?",
+    "answer": "Contact the registrar or academic administration office.",
+    "language": "en"
+  },
+  {
+    "id": "RU111",
+    "category": "Careers, Research and Safety",
+    "question": "Does the university provide internship support?",
+    "answer": "Please contact your programme coordinator about internship requirements and support.",
+    "language": "en"
+  },
+  {
+    "id": "RU112",
+    "category": "Careers, Research and Safety",
+    "question": "How do I apply for an internship?",
+    "answer": "Follow your programme's internship application guidelines.",
+    "language": "en"
+  },
+  {
+    "id": "RU113",
+    "category": "Careers, Research and Safety",
+    "question": "Does the university offer career guidance?",
+    "answer": "Please enquire with student services about available career guidance.",
+    "language": "en"
+  },
+  {
+    "id": "RU114",
+    "category": "Careers, Research and Safety",
+    "question": "How do I choose a final year project topic?",
+    "answer": "Choose a topic aligned with your programme requirements, interests, and supervisor's guidance.",
+    "language": "en"
+  },
+  {
+    "id": "RU115",
+    "category": "Careers, Research and Safety",
+    "question": "How do I submit my final year project?",
+    "answer": "Follow your supervisor's submission instructions and official deadlines.",
+    "language": "en"
+  },
+  {
+    "id": "RU116",
+    "category": "Careers, Research and Safety",
+    "question": "How do I contact my FYP supervisor?",
+    "answer": "Use the contact information or communication method provided by your academic department.",
+    "language": "en"
+  },
+  {
+    "id": "RU117",
+    "category": "Careers, Research and Safety",
+    "question": "Are student clubs available?",
+    "answer": "Please check with student services for currently active clubs and activities.",
+    "language": "en"
+  },
+  {
+    "id": "RU118",
+    "category": "Careers, Research and Safety",
+    "question": "How can I participate in student events?",
+    "answer": "Look for official student activity announcements.",
+    "language": "en"
+  },
+  {
+    "id": "RU119",
+    "category": "Careers, Research and Safety",
+    "question": "What should I do during a campus emergency?",
+    "answer": "Move to safety, follow campus emergency instructions, and contact emergency services when necessary. In Malaysia, call 999 for emergencies.",
+    "language": "en"
+  },
+  {
+    "id": "RU120",
+    "category": "Careers, Research and Safety",
+    "question": "How do I report a safety concern?",
+    "answer": "Contact campus administration or the appropriate safety personnel.",
+    "language": "en"
+  },
+  {
+    "id": "RU121",
+    "category": "Campus Visits",
+    "question": "How can I visit Raffles University?",
+    "answer": "We'd love to welcome you to Raffles University! Our campus is at G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. You can contact our team at +607 5352515 to enquire about arranging a campus visit.",
+    "aliases": [
+      "how to visit uni",
+      "can i visit university",
+      "can i come to raffles",
+      "can i tour the campus",
+      "how to visit raffles",
+      "campus visit",
+      "i want to visit the university",
+      "how can i see the campus",
+      "boleh lawat universiti",
+      "nak datang universiti"
+    ],
+    "language": "en"
+  },
+  {
+    "id": "RU122",
+    "category": "Campus Location",
+    "question": "What is the address of Raffles University?",
+    "answer": "You can find us at G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor, Malaysia. Feel free to contact us if you need help planning your visit!",
+    "aliases": [
+      "location detail",
+      "location details",
+      "uni location",
+      "where is raffles",
+      "where is the university",
+      "where are you located",
+      "give me the address",
+      "campus address",
+      "raffles location",
+      "where is the campus",
+      "alamat universiti",
+      "universiti dekat mana"
+    ],
+    "language": "en"
+  },
+  {
+    "id": "RU123",
+    "category": "University Leadership",
+    "question": "Who is the president of Raffles University?",
+    "answer": "The President of Raffles University is Associate Professor Greg Pritchard.",
+    "aliases": [
+      "who is the president",
+      "university president",
+      "name of president",
+      "who leads raffles university",
+      "who is the head of raffles university",
+      "president of raffles",
+      "siapa presiden universiti"
+    ],
+    "language": "en"
+  },
+  {
+    "id": "RU124",
+    "category": "Contact Information",
+    "question": "What are Raffles University's contact details?",
+    "answer": "You can contact Raffles University at +607 5352515, or email enquiry@raffles-university.edu.my. How else can I help?",
+    "aliases": [
+      "contact details",
+      "university phone number",
+      "how can i call raffles",
+      "university email",
+      "contact number",
+      "how to contact university",
+      "nombor telefon universiti"
+    ],
+    "language": "en"
+  },
+  {
+    "id": "RU125",
+    "category": "Operating Hours",
+    "question": "What time does Raffles University open?",
+    "answer": "Raffles University's published operating hours are Monday to Friday, from 8:30 AM to 5:30 PM. Please confirm availability before visiting.",
+    "aliases": [
+      "opening hours",
+      "what time university opens",
+      "when is university open",
+      "campus working hours",
+      "operating hours",
+      "what time does campus close",
+      "waktu operasi universiti"
+    ],
+    "language": "en"
+  },
+  {
+    "id": "RU126",
+    "category": "Student Leadership",
+    "question": "Who is the student council president in 2026?",
+    "answer": "The Raffles University Student Representative Council President for 2026 is Lenisha Nagalingam.",
+    "aliases": [
+      "src president",
+      "student council president",
+      "who leads the student council",
+      "who is the src president"
+    ],
+    "language": "en"
+  }
+]

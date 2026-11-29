@@ -1,0 +1,962 @@
+
+/* ==========================================
+   RAFFLES UNIVERSITY
+   HOLOGRAPHIC AI HELPDESK
+   TWO-PANEL DESIGN
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #080d20;
+    --panel: rgba(16, 24, 51, 0.91);
+    --border: rgba(116, 170, 255, 0.24);
+    --purple: #9775ff;
+    --cyan: #64e6ff;
+    --text: #f2f5ff;
+    --muted: #a3afd1;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    font-family: 'Outfit', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 3px;
+}
+
+/* BACKGROUND */
+
+.background-glow {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    filter: blur(130px);
+    opacity: 0.19;
+    z-index: -2;
+    pointer-events: none;
+}
+
+.glow-one {
+    background: #6948da;
+    top: -250px;
+    left: -250px;
+}
+
+.glow-two {
+    background: #00bdd8;
+    bottom: -220px;
+    right: -240px;
+}
+
+.grid-overlay {
+    position: fixed;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(120,160,255,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(120,160,255,.035) 1px, transparent 1px);
+    background-size: 55px 55px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* HEADER */
+
+.navbar {
+    max-width: 1600px;
+    margin: auto;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-symbol {
+    color: var(--cyan);
+    font-size: 38px;
+    text-shadow: 0 0 25px var(--cyan);
+}
+
+.brand strong {
+    display: block;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.brand small {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.connection-status,
+.display-indicator {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    color: var(--cyan);
+    letter-spacing: 1.5px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #5cf6d0;
+    box-shadow: 0 0 14px #5cf6d0;
+    flex-shrink: 0;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 32px 20px 45px;
+}
+
+.eyebrow {
+    color: var(--cyan);
+    font-size: 11px;
+    letter-spacing: 2.5px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 4.5vw, 62px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #ac85ff, #67e8ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 640px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* MAIN TWO-COLUMN LAYOUT */
+
+.dashboard {
+    max-width: 1550px;
+    margin: 0 auto;
+    padding: 0 25px 65px;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: stretch;
+    gap: 24px;
+}
+
+.control-panel,
+.ai-display-panel {
+    min-width: 0;
+    padding: 28px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    box-shadow: 0 15px 55px rgba(0, 0, 0, .25);
+}
+
+/* LEFT PANEL */
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.panel-heading h2 {
+    margin: 10px 0;
+    font-size: 25px;
+}
+
+.panel-tag {
+    color: var(--cyan);
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.panel-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 25px 0;
+}
+
+/* SELECTABLE AVATARS */
+
+.avatar-selector {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 9px;
+    margin-top: 20px;
+}
+
+.avatar-card {
+    min-width: 0;
+    padding: 7px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    background: #1a2547;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    color: white;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+}
+
+.avatar-card img {
+    width: 100%;
+    height: 90px;
+    object-fit: cover;
+    object-position: center 22%;
+    border-radius: 9px;
+}
+
+.avatar-card strong {
+    font-size: 12px;
+}
+
+.avatar-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--cyan);
+}
+
+.avatar-card.active {
+    background: #253566;
+    border-color: var(--cyan);
+    box-shadow: 0 0 22px rgba(70, 220, 255, .25);
+}
+
+/* LANGUAGE */
+
+.language-section label {
+    display: block;
+    margin-bottom: 11px;
+    font-size: 14px;
+    color: #d9e0ff;
+}
+
+.language-section select {
+    width: 100%;
+    padding: 14px;
+    background: #202b49;
+    color: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+/* QUESTION INPUT */
+
+.question-section {
+    margin-top: 25px;
+}
+
+.question-section h3,
+.quick-section h3,
+.conversation-heading h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+}
+
+.question-section p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.question-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-top: 13px;
+    resize: vertical;
+    background: #141e3d;
+    color: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    line-height: 1.6;
+}
+
+.question-form textarea::placeholder {
+    color: #8190bd;
+}
+
+.input-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.mic-button,
+.send-button {
+    flex: 1;
+    padding: 14px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.mic-button {
+    background: #27345b;
+    color: #e7ebff;
+    border: 1px solid var(--border);
+}
+
+.send-button {
+    background: linear-gradient(115deg, #7655ed, #0da8ce);
+    color: white;
+    border: none;
+}
+
+.mic-button:hover,
+.send-button:hover {
+    filter: brightness(1.16);
+}
+
+/* QUICK QUESTIONS */
+
+.quick-section {
+    margin-top: 26px;
+}
+
+.quick-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 13px;
+}
+
+.quick-btn {
+    background: #252f54;
+    color: #dce4ff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 9px 13px;
+    font-size: 12px;
+}
+
+.quick-btn:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+/* CONVERSATION HISTORY */
+
+.conversation-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#clear-chat {
+    background: transparent;
+    border: none;
+    color: var(--cyan);
+    font-size: 12px;
+}
+
+.chat-messages {
+    height: 235px;
+    margin-top: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow-y: auto;
+    background: rgba(5, 11, 30, .6);
+    border-radius: 14px;
+    border: 1px solid rgba(115, 165, 255, .12);
+}
+
+.message {
+    max-width: 90%;
+    padding: 13px 15px;
+    border-radius: 15px;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.message p {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+.message.assistant {
+    background: rgba(43, 57, 104, .72);
+    border: 1px solid rgba(105, 190, 255, .18);
+    align-self: flex-start;
+}
+
+.message.user {
+    background: linear-gradient(115deg, #6446bd, #226a9b);
+    align-self: flex-end;
+}
+
+.message-label {
+    color: var(--cyan);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.footer-label {
+    margin-top: 25px;
+    text-align: center;
+    color: #7786b2;
+    letter-spacing: 1px;
+    font-size: 10px;
+}
+
+/* RIGHT PANEL */
+
+.ai-display-panel {
+    display: flex;
+    flex-direction: column;
+}
+
+.display-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.display-header h2 {
+    margin: 8px 0;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.hologram-stage {
+    position: relative;
+    width: 100%;
+    max-width: 540px;
+    margin: 45px auto 20px;
+}
+
+.hologram-ring {
+    position: absolute;
+    border: 1px solid rgba(101, 226, 255, .35);
+    border-radius: 29px;
+    animation: pulse-ring 4s ease-in-out infinite alternate;
+    pointer-events: none;
+}
+
+.ring-one {
+    inset: -13px;
+}
+
+.ring-two {
+    inset: -24px;
+    border-color: rgba(161, 106, 255, .22);
+    animation-delay: 1s;
+}
+
+@keyframes pulse-ring {
+    from {
+        opacity: .35;
+        box-shadow: 0 0 5px rgba(93, 218, 255, .15);
+    }
+
+    to {
+        opacity: 1;
+        box-shadow: 0 0 30px rgba(93, 218, 255, .25);
+    }
+}
+
+.hologram-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border: 2px solid var(--cyan);
+    border-radius: 22px;
+    overflow: hidden;
+    background: #111c37;
+    box-shadow:
+        0 0 30px rgba(83, 218, 255, .32),
+        inset 0 0 30px rgba(83, 218, 255, .12);
+}
+
+.hologram-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    transition: opacity .2s;
+}
+
+.scan-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    z-index: 2;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(101, 230, 255, .85),
+        transparent
+    );
+    box-shadow: 0 0 20px var(--cyan);
+    animation: scan 5s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes scan {
+    0% { top: 0%; opacity: 0; }
+    12% { opacity: 1; }
+    88% { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+}
+
+.avatar-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px;
+    text-align: center;
+    background: linear-gradient(
+        transparent,
+        rgba(7, 14, 34, .9)
+    );
+    color: var(--cyan);
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.ai-status-section {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.ai-status-section h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.ai-status-section p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.ai-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    color: var(--cyan);
+    font-size: 13px;
+}
+
+/* SOUND WAVE */
+
+.sound-wave {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    height: 55px;
+    margin-top: 15px;
+}
+
+.sound-wave span {
+    width: 5px;
+    height: 8px;
+    border-radius: 5px;
+    background: linear-gradient(var(--purple), var(--cyan));
+    opacity: .5;
+}
+
+.sound-wave.active span {
+    animation: waveform .7s ease-in-out infinite alternate;
+}
+
+.sound-wave span:nth-child(2n) {
+    animation-delay: .2s;
+}
+
+.sound-wave span:nth-child(3n) {
+    animation-delay: .4s;
+}
+
+@keyframes waveform {
+    from { height: 6px; }
+    to { height: 42px; }
+}
+
+/* AI SUBTITLE PANEL */
+
+.subtitle-panel {
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    background: rgba(6, 13, 35, .65);
+    border: 1px solid rgba(105, 193, 255, .18);
+    border-radius: 16px;
+}
+
+.subtitle-panel span {
+    color: var(--cyan);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.subtitle-panel p {
+    color: #d9e3ff;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.display-footer {
+    margin-top: auto;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: #8495c4;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+/* WEBSITE FOOTER */
+
+.site-footer {
+    text-align: center;
+    padding: 30px 15px 45px;
+    border-top: 1px solid var(--border);
+}
+
+.site-footer p {
+    color: var(--cyan);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.site-footer span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        max-width: 850px;
+    }
+
+    .hologram-stage {
+        max-width: 470px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .connection-status {
+        font-size: 9px;
+    }
+
+    .dashboard {
+        padding: 0 14px 40px;
+    }
+
+    .control-panel,
+    .ai-display-panel {
+        padding: 19px;
+    }
+
+    .avatar-selector {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .avatar-card img {
+        height: 110px;
+    }
+
+    .hero {
+        padding: 25px 15px 35px;
+    }
+
+    .input-actions {
+        flex-direction: column;
+    }
+
+    .display-indicator {
+        display: none;
+    }
+
+    .hologram-stage {
+        max-width: 340px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+
+
+/* ==========================================
+   PHASE 6 - AVATAR IDLE ANIMATION
+   Gentle movement while waiting for user
+========================================== */
+
+/* Subtle floating and breathing movement */
+@keyframes avatar-idle {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-7px) scale(1.012);
+    }
+}
+
+/* Activate idle animation */
+.hologram-frame img {
+    animation: avatar-idle 5s ease-in-out infinite;
+    transform-origin: center 65%;
+    will-change: transform;
+}
+
+/* Soft holographic glow */
+@keyframes hologram-idle-glow {
+    0%, 100% {
+        box-shadow:
+            0 0 20px rgba(80, 220, 255, 0.25),
+            inset 0 0 20px rgba(80, 220, 255, 0.08);
+    }
+
+    50% {
+        box-shadow:
+            0 0 48px rgba(100, 170, 255, 0.45),
+            inset 0 0 25px rgba(140, 110, 255, 0.16);
+    }
+}
+
+.hologram-frame {
+    animation: hologram-idle-glow 5s ease-in-out infinite;
+}
+
+/* Keep avatar still for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .hologram-frame,
+    .hologram-frame img {
+        animation: none !important;
+    }
+}
+
+
+/* ==========================================
+   PHASE 6 - IDLE VIDEO SUPPORT
+========================================== */
+
+.hologram-frame .avatar-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    z-index: 1;
+}
+
+/* Ensure hidden videos never cover the portrait */
+.hologram-frame .avatar-video[hidden] {
+    display: none !important;
+}
+
+/* No floating animation during video playback */
+.hologram-frame:has(.avatar-video:not([hidden])) img {
+    animation: none;
+}
+
+.hologram-frame:has(.avatar-video:not([hidden])) .scan-line {
+    z-index: 2;
+}
+
+/* ==========================================
+   MICROPHONE LISTENING ANIMATION
+========================================== */
+
+#mic-button.listening {
+    background: #ff3b7a;
+    color: white;
+    box-shadow: 0 0 20px rgba(255, 59, 122, 0.7);
+    animation: microphone-pulse 1.2s infinite;
+}
+
+@keyframes microphone-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 59, 122, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 15px rgba(255, 59, 122, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 59, 122, 0);
+    }
+}
+/* Keep the language selector at the right edge of the header. */
+.nav-controls {
+    margin-inline-start: auto;
+    min-width: 0;
+}
+.nav-controls .language-section select {
+    width: auto;
+    max-width: 100%;
+    color-scheme: dark;
+}
+@media (max-width: 650px) {
+    .nav-controls .language-section select {
+        width: 100%;
+    }
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+#hologram-frame .scan-line {
+    display: none;
+}
+
+#hologram-frame {
+    --idle-zoom: 1.18;
+    --idle-focus-y: 43%;
+    overflow: hidden;
+}
+
+#hologram-frame #active-avatar,
+#hologram-frame .raffles-idle-loop {
+    object-fit: cover;
+    transform-origin: 50% var(--idle-focus-y);
+    scale: var(--idle-zoom);
+}
+
+#hologram-frame .raffles-idle-loop {
+    translate: 0 8%;
+}
+
+.hologram-stage {
+    max-width: 420px;
+}
+
+@media (max-width: 650px) {
+    .hologram-stage {
+        max-width: 320px;
+    }
+}
+
+.brand-logo {
+    display: block;
+    width: auto;
+    height: 64px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+
+.hologram-stage + .sound-wave {
+    margin: 12px auto 0;
+}
+
+#backend-status[data-state="checking"] .status-dot {
+    background: #94a3b8;
+    box-shadow: none;
+}
+
+#backend-status[data-state="online"] .status-dot {
+    background: #34d9a4;
+    box-shadow: 0 0 8px #34d9a4;
+}
+
+#backend-status[data-state="offline"] .status-dot {
+    background: #f87171;
+    box-shadow: 0 0 8px #f87171;
+}
+
+.question-form .input-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#mic-button {
+    display: grid;
+    place-items: center;
+    flex: 0 0 48px;
+    min-height: 48px;
+    padding: 0;
+}
+
+#retry-mic {
+    flex: 0 0 auto;
+}
+
+.mic-feedback {
+    margin: 8px 0 0;
+    font-size: 0.85rem;
+}
+
+.mic-feedback:empty {
+    display: none;
+}
